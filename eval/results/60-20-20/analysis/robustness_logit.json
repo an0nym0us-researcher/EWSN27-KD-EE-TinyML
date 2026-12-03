@@ -1,0 +1,176 @@
+{
+  "split": "60/20/20",
+  "kd": "logit",
+  "topology": "D",
+  "run": 5,
+  "calibration": {
+    "n_test": 22200,
+    "overall_accuracy_pct": 81.74774774774775,
+    "ece": 0.09284224528987126,
+    "ece_pct_points": 9.284224528987126,
+    "bins": [
+      {
+        "lo": 0.0,
+        "hi": 0.1,
+        "count": 0,
+        "avg_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lo": 0.1,
+        "hi": 0.2,
+        "count": 12,
+        "avg_confidence": 0.19921875,
+        "accuracy": 0.0
+      },
+      {
+        "lo": 0.2,
+        "hi": 0.30000000000000004,
+        "count": 125,
+        "avg_confidence": 0.26078125834465027,
+        "accuracy": 0.104
+      },
+      {
+        "lo": 0.30000000000000004,
+        "hi": 0.4,
+        "count": 568,
+        "avg_confidence": 0.3532886803150177,
+        "accuracy": 0.19718309859154928
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.5,
+        "count": 821,
+        "avg_confidence": 0.4555467665195465,
+        "accuracy": 0.28867235079171744
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6000000000000001,
+        "count": 439,
+        "avg_confidence": 0.5306894183158875,
+        "accuracy": 0.3621867881548975
+      },
+      {
+        "lo": 0.6000000000000001,
+        "hi": 0.7000000000000001,
+        "count": 702,
+        "avg_confidence": 0.6463174223899841,
+        "accuracy": 0.3319088319088319
+      },
+      {
+        "lo": 0.7000000000000001,
+        "hi": 0.8,
+        "count": 1247,
+        "avg_confidence": 0.7576245665550232,
+        "accuracy": 0.4450681635926223
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.9,
+        "count": 922,
+        "avg_confidence": 0.8402589559555054,
+        "accuracy": 0.5292841648590022
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.0,
+        "count": 17364,
+        "avg_confidence": 0.9901677966117859,
+        "accuracy": 0.9416609076249712
+      }
+    ]
+  },
+  "signal_power_proxy": {
+    "note": "signal-power proxy, not SNR; Noise class excluded",
+    "quintiles": [
+      {
+        "quintile": 1,
+        "power_lo": 7.808325861935285,
+        "power_hi": 77.25916421449124,
+        "n": 3700,
+        "ee_accuracy_pct": 67.05405405405406,
+        "mean_confidence_pct": 85.89062690734863
+      },
+      {
+        "quintile": 2,
+        "power_lo": 77.25916421449124,
+        "power_hi": 86.84266499119717,
+        "n": 3700,
+        "ee_accuracy_pct": 64.56756756756756,
+        "mean_confidence_pct": 81.56577348709106
+      },
+      {
+        "quintile": 3,
+        "power_lo": 86.84266499119717,
+        "power_hi": 99.92905905750956,
+        "n": 3700,
+        "ee_accuracy_pct": 70.37837837837839,
+        "mean_confidence_pct": 84.9852204322815
+      },
+      {
+        "quintile": 4,
+        "power_lo": 99.92905905750956,
+        "power_hi": 124.06444857122413,
+        "n": 3700,
+        "ee_accuracy_pct": 91.21621621621621,
+        "mean_confidence_pct": 95.7614004611969
+      },
+      {
+        "quintile": 5,
+        "power_lo": 124.06444857122413,
+        "power_hi": 435.4251389215942,
+        "n": 3700,
+        "ee_accuracy_pct": 97.27027027027026,
+        "mean_confidence_pct": 98.38365912437439
+      }
+    ]
+  },
+  "ood": {
+    "probe_a_degradation": [
+      {
+        "noise_level_x_signal_std": 0.0,
+        "ee_accuracy_pct": 78.0972972972973,
+        "mean_confidence_pct": 89.3173336982727
+      },
+      {
+        "noise_level_x_signal_std": 0.25,
+        "ee_accuracy_pct": 75.44864864864866,
+        "mean_confidence_pct": 88.09189200401306
+      },
+      {
+        "noise_level_x_signal_std": 0.5,
+        "ee_accuracy_pct": 59.87027027027027,
+        "mean_confidence_pct": 86.20737195014954
+      },
+      {
+        "noise_level_x_signal_std": 1.0,
+        "ee_accuracy_pct": 38.95135135135135,
+        "mean_confidence_pct": 94.08485889434814
+      },
+      {
+        "noise_level_x_signal_std": 2.0,
+        "ee_accuracy_pct": 25.98378378378378,
+        "mean_confidence_pct": 96.39638662338257
+      },
+      {
+        "noise_level_x_signal_std": 4.0,
+        "ee_accuracy_pct": 20.075675675675676,
+        "mean_confidence_pct": 95.76887488365173
+      }
+    ],
+    "probe_b_structurally_ood": {
+      "n_samples": 2000,
+      "mean_confidence_pct": 90.80175757408142,
+      "pct_would_early_exit_at_tau_0.7": 84.05,
+      "predicted_class_distribution": {
+        "CV2X": 325,
+        "ITSG5": 1675,
+        "LTE": 0,
+        "5G": 0,
+        "WiFi": 0,
+        "Noise": 0
+      }
+    }
+  }
+}

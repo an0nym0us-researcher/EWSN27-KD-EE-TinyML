@@ -1,0 +1,1002 @@
+[
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "0"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_0.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "0"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_0.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "1"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_1.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "1"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_1.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "2"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_2.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "2"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_2.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "3"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_3.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "3"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_3.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "4"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_4.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "4"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_4.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "5"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_5.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "5"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_5.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "6"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_6.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "6"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_6.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "7"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_7.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "7"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_7.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "8"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_8.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "8"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_8.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "9"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_9.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "9"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_9.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "10"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_10.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "10"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_10.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "11"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_11.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "11"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_11.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "12"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_12.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "12"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_12.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "13"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_13.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "13"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_13.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "14"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_14.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "14"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_14.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "15"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_15.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "15"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_15.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "16"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_16.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "16"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_16.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "17"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_17.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "17"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_17.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "18"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_18.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "18"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_18.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "19"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_19.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "19"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_19.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "20"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_20.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "20"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_20.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "21"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_21.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "21"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_21.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "22"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_22.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "22"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_22.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "23"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_23.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "23"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_23.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "24"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_24.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "24"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_24.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "25"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_25.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "25"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_25.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "26"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_26.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "26"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_26.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "27"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_27.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "27"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_27.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "28"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_28.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "28"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_28.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "29"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_29.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "29"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_29.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "30"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_30.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "30"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_30.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "31"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_31.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "31"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_31.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "32"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_32.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "32"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_32.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "33"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_33.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "33"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_33.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "34"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_34.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "34"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_34.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "35"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_35.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "35"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_35.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "36"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_36.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "36"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_36.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "37"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_37.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "37"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_37.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "38"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_38.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "38"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_38.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "39"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_39.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "39"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_39.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "40"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_40.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "40"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_40.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "41"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_41.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "41"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_41.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "42"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_42.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "42"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_42.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "43"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_43.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "43"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_43.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "44"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_44.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "44"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_44.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "45"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_45.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "45"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_45.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "46"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_46.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "46"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_46.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "47"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_47.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "47"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_47.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "48"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_48.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "48"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_48.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "small",
+   "--run-id",
+   "49"
+  ],
+  "out": "/data/results/60-20-20/baselines/small_49.json"
+ },
+ {
+  "cmd": [
+   "training/baselines/train_baseline.py",
+   "--capacity",
+   "medium",
+   "--run-id",
+   "49"
+  ],
+  "out": "/data/results/60-20-20/baselines/medium_49.json"
+ }
+]

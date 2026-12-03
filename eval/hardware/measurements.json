@@ -1,0 +1,203 @@
+{
+ "sampling_period_s": 6.144e-05,
+ "firmwares": {
+  "static_d": {
+   "windows": 96,
+   "lag_samples": 155,
+   "lag_ms": 9.5232,
+   "lag_p5_p95": [
+    155.0,
+    155.0
+   ],
+   "paths": {
+    "static": {
+     "n": 96,
+     "enough": true,
+     "latency_ms": 74.6048,
+     "energy_mJ": 2.588535374410455,
+     "energy_mJ_uncorrected": 2.3829421332562046,
+     "latency_ms_std": 0.045633391283138654,
+     "energy_mJ_std": 0.005174951620049228,
+     "power_mW": 34.696624954264614,
+     "median_window": {
+      "latency_ms": 74.58815999999999,
+      "energy_mJ": 2.590214207234187,
+      "energy_mJ_uncorrected": 2.383817187141126,
+      "start": 106458,
+      "end": 107672
+     }
+    }
+   },
+   "unassigned_windows": 0
+  },
+  "ee_maxpool_early": {
+   "windows": 116,
+   "lag_samples": 155,
+   "lag_ms": 9.5232,
+   "lag_p5_p95": [
+    155.0,
+    156.0
+   ],
+   "paths": {
+    "early_exit_path": {
+     "n": 116,
+     "enough": true,
+     "latency_ms": 47.644071724137945,
+     "energy_mJ": 1.670173904289915,
+     "energy_mJ_uncorrected": 1.4634823770623817,
+     "latency_ms_std": 0.04520103432360639,
+     "energy_mJ_std": 0.004016715581612242,
+     "power_mW": 35.05522158432023,
+     "median_window": {
+      "latency_ms": 47.616,
+      "energy_mJ": 1.6836392532512563,
+      "energy_mJ_uncorrected": 1.47736306427163,
+      "start": 256634,
+      "end": 257409
+     }
+    }
+   },
+   "unassigned_windows": 0
+  },
+  "ee_maxpool_final": {
+   "windows": 96,
+   "lag_samples": 155,
+   "lag_ms": 9.5232,
+   "lag_p5_p95": [
+    155.0,
+    155.0
+   ],
+   "paths": {
+    "final_exit_path": {
+     "n": 96,
+     "enough": true,
+     "latency_ms": 86.26112,
+     "energy_mJ": 2.9984697359817147,
+     "energy_mJ_uncorrected": 2.791774459994049,
+     "latency_ms_std": 0.06840219879506962,
+     "energy_mJ_std": 0.004568513275163174,
+     "power_mW": 34.760373714119204,
+     "median_window": {
+      "latency_ms": 86.26176,
+      "energy_mJ": 2.9955208726277838,
+      "energy_mJ_uncorrected": 2.788596306925603,
+      "start": 297246,
+      "end": 298650
+     }
+    }
+   },
+   "unassigned_windows": 0
+  },
+  "ee_maxpool_calib": {
+   "windows": 97,
+   "lag_samples": 155,
+   "lag_ms": 9.5232,
+   "lag_p5_p95": [
+    154.8,
+    155.0
+   ],
+   "paths": {
+    "calib_early": {
+     "n": 86,
+     "enough": false,
+     "latency_ms": 47.593853023255804,
+     "energy_mJ": 1.668068532702184,
+     "energy_mJ_uncorrected": 1.4615664185355042,
+     "latency_ms_std": 0.05292969253004651,
+     "energy_mJ_std": 0.004758599524875103,
+     "power_mW": 35.04797274518111,
+     "median_window": {
+      "latency_ms": 47.616,
+      "energy_mJ": 1.6673763410172149,
+      "energy_mJ_uncorrected": 1.4602910521711654,
+      "start": 293880,
+      "end": 294655
+     }
+    },
+    "calib_final": {
+     "n": 11,
+     "enough": false,
+     "latency_ms": 86.6304,
+     "energy_mJ": 3.024753966665702,
+     "energy_mJ_uncorrected": 2.817117733706238,
+     "latency_ms_std": 0.05239620805155571,
+     "energy_mJ_std": 0.007156373643864335,
+     "power_mW": 34.915585471592216,
+     "median_window": {
+      "latency_ms": 86.6304,
+      "energy_mJ": 3.0253142785400216,
+      "energy_mJ_uncorrected": 2.818145424636586,
+      "start": 194063,
+      "end": 195473
+     }
+    }
+   },
+   "unassigned_windows": 0
+  },
+  "baseline_small": {
+   "windows": 95,
+   "lag_samples": 155,
+   "lag_ms": 9.5232,
+   "lag_p5_p95": [
+    155.0,
+    155.0
+   ],
+   "paths": {
+    "baseline_small": {
+     "n": 95,
+     "enough": true,
+     "latency_ms": 108.85680505263157,
+     "energy_mJ": 3.922115086379901,
+     "energy_mJ_uncorrected": 3.7165169475934023,
+     "latency_ms_std": 0.05757774284663142,
+     "energy_mJ_std": 0.007536632487165277,
+     "power_mW": 36.03004299132636,
+     "median_window": {
+      "latency_ms": 108.87167999999998,
+      "energy_mJ": 3.9215302001391996,
+      "energy_mJ_uncorrected": 3.715843658667122,
+      "start": 98576,
+      "end": 100348
+     }
+    }
+   },
+   "unassigned_windows": 0
+  },
+  "baseline_medium": {
+   "windows": 105,
+   "lag_samples": 155,
+   "lag_ms": 9.5232,
+   "lag_p5_p95": [
+    154.0,
+    155.0
+   ],
+   "paths": {
+    "baseline_medium": {
+     "n": 105,
+     "enough": true,
+     "latency_ms": 367.1332571428571,
+     "energy_mJ": 13.639063649789392,
+     "energy_mJ_uncorrected": 13.430628575460815,
+     "latency_ms_std": 0.2217838095413897,
+     "energy_mJ_std": 0.018802276427790532,
+     "power_mW": 37.15018052300932,
+     "median_window": {
+      "latency_ms": 367.104,
+      "energy_mJ": 13.621548289584045,
+      "energy_mJ_uncorrected": 13.414512062106255,
+      "start": 542664,
+      "end": 548639
+     }
+    }
+   },
+   "unassigned_windows": 0
+  }
+ },
+ "end_to_end_check": {
+  "final_share_on_device": 0.1134020618556701,
+  "latency_ms_measured": 52.020677938144324,
+  "latency_ms_predicted": 52.02332462140065,
+  "energy_mJ_measured": 1.8219194582032017,
+  "energy_mJ_predicted": 1.8208053903580572
+ }
+}

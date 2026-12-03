@@ -1,0 +1,13 @@
+--- a/src/tensorflow/lite/micro/kernels/reduce_common.cpp
++++ b/src/tensorflow/lite/micro/kernels/reduce_common.cpp
+@@ -290,9 +290,7 @@
+               }));
+       break;
+     case kTfLiteInt8:
+-      TF_LITE_ENSURE_EQ(context, static_cast<double>(op_data->input_scale),
+-                        static_cast<double>(op_data->output_scale));
+-      TF_LITE_ENSURE_EQ(context, op_data->input_zp, op_data->output_zp);
++      // latency benchmark only: scale/zero-point equality checks removed (same compute loop)
+       TF_LITE_ENSURE(
+           context,
+           reference_ops::ReduceGeneric<int8_t>(

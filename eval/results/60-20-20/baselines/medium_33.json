@@ -1,0 +1,15 @@
+{
+  "config": "baseline_cnn",
+  "capacity": "medium",
+  "run_id": 33,
+  "split": "60/20/20",
+  "gpu": 0,
+  "param_count": 59382,
+  "qat_param_count": 59896,
+  "validation_acc": 0.8971171171171172,
+  "last_epoch_validation_acc": 0.8792792558670044,
+  "test_acc": 0.8999999761581421,
+  "tflite_bytes": 73344,
+  "epochs_run": 42,
+  "elapsed_seconds": 492.0973918437958
+}

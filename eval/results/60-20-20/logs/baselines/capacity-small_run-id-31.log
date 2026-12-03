@@ -1,0 +1,222 @@
+baselines/train_baseline.py --capacity small --run-id 31
+2026-11-26 01:16:40.145569: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-26 01:16:40.145619: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-26 01:16:40.147158: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+Epoch 1/128
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795655820.097129     350 device_compiler.h:186] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+261/261 - 12s - loss: 1.0740 - accuracy: 0.6209 - val_loss: 1.6518 - val_accuracy: 0.4967 - lr: 0.0010 - 12s/epoch - 45ms/step
+Epoch 2/128
+261/261 - 5s - loss: 0.6154 - accuracy: 0.8027 - val_loss: 0.6253 - val_accuracy: 0.8095 - lr: 0.0010 - 5s/epoch - 21ms/step
+Epoch 3/128
+261/261 - 5s - loss: 0.4855 - accuracy: 0.8378 - val_loss: 0.5197 - val_accuracy: 0.8243 - lr: 0.0010 - 5s/epoch - 21ms/step
+Epoch 4/128
+261/261 - 6s - loss: 0.4245 - accuracy: 0.8541 - val_loss: 0.4278 - val_accuracy: 0.8477 - lr: 0.0010 - 6s/epoch - 23ms/step
+Epoch 5/128
+261/261 - 6s - loss: 0.3851 - accuracy: 0.8636 - val_loss: 0.4102 - val_accuracy: 0.8558 - lr: 0.0010 - 6s/epoch - 23ms/step
+Epoch 6/128
+261/261 - 6s - loss: 0.3593 - accuracy: 0.8708 - val_loss: 0.4321 - val_accuracy: 0.8307 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 7/128
+261/261 - 6s - loss: 0.3412 - accuracy: 0.8762 - val_loss: 0.4611 - val_accuracy: 0.8132 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 8/128
+261/261 - 6s - loss: 0.3263 - accuracy: 0.8810 - val_loss: 0.3424 - val_accuracy: 0.8774 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 9/128
+261/261 - 6s - loss: 0.3163 - accuracy: 0.8854 - val_loss: 0.3296 - val_accuracy: 0.8767 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 10/128
+261/261 - 6s - loss: 0.3097 - accuracy: 0.8871 - val_loss: 0.3642 - val_accuracy: 0.8556 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 11/128
+261/261 - 6s - loss: 0.3009 - accuracy: 0.8901 - val_loss: 0.3539 - val_accuracy: 0.8745 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 12/128
+261/261 - 6s - loss: 0.2933 - accuracy: 0.8936 - val_loss: 0.3967 - val_accuracy: 0.8479 - lr: 0.0010 - 6s/epoch - 23ms/step
+Epoch 13/128
+261/261 - 6s - loss: 0.2900 - accuracy: 0.8945 - val_loss: 0.3884 - val_accuracy: 0.8534 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 14/128
+261/261 - 6s - loss: 0.2832 - accuracy: 0.8960 - val_loss: 0.3410 - val_accuracy: 0.8805 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 15/128
+261/261 - 6s - loss: 0.2775 - accuracy: 0.8982 - val_loss: 0.3271 - val_accuracy: 0.8882 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 16/128
+261/261 - 6s - loss: 0.2729 - accuracy: 0.8998 - val_loss: 0.3011 - val_accuracy: 0.8852 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 17/128
+261/261 - 6s - loss: 0.2702 - accuracy: 0.9012 - val_loss: 0.3609 - val_accuracy: 0.8682 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 18/128
+261/261 - 5s - loss: 0.2655 - accuracy: 0.9021 - val_loss: 0.3447 - val_accuracy: 0.8621 - lr: 0.0010 - 5s/epoch - 21ms/step
+Epoch 19/128
+261/261 - 6s - loss: 0.2652 - accuracy: 0.9023 - val_loss: 0.3063 - val_accuracy: 0.8866 - lr: 0.0010 - 6s/epoch - 22ms/step
+Epoch 20/128
+261/261 - 7s - loss: 0.2616 - accuracy: 0.9040 - val_loss: 0.2954 - val_accuracy: 0.8923 - lr: 0.0010 - 7s/epoch - 26ms/step
+Epoch 21/128
+261/261 - 7s - loss: 0.2590 - accuracy: 0.9045 - val_loss: 0.3186 - val_accuracy: 0.8810 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 22/128
+261/261 - 7s - loss: 0.2591 - accuracy: 0.9053 - val_loss: 0.3297 - val_accuracy: 0.8749 - lr: 0.0010 - 7s/epoch - 26ms/step
+Epoch 23/128
+261/261 - 7s - loss: 0.2531 - accuracy: 0.9069 - val_loss: 0.3162 - val_accuracy: 0.8856 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 24/128
+261/261 - 7s - loss: 0.2513 - accuracy: 0.9082 - val_loss: 0.2962 - val_accuracy: 0.8895 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 25/128
+261/261 - 7s - loss: 0.2467 - accuracy: 0.9092 - val_loss: 0.3195 - val_accuracy: 0.8926 - lr: 0.0010 - 7s/epoch - 29ms/step
+Epoch 26/128
+261/261 - 7s - loss: 0.2475 - accuracy: 0.9088 - val_loss: 0.2957 - val_accuracy: 0.8898 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 27/128
+261/261 - 8s - loss: 0.2454 - accuracy: 0.9091 - val_loss: 0.4055 - val_accuracy: 0.8642 - lr: 0.0010 - 8s/epoch - 29ms/step
+Epoch 28/128
+261/261 - 7s - loss: 0.2429 - accuracy: 0.9102 - val_loss: 0.2907 - val_accuracy: 0.8900 - lr: 0.0010 - 7s/epoch - 29ms/step
+Epoch 29/128
+261/261 - 7s - loss: 0.2412 - accuracy: 0.9113 - val_loss: 0.2984 - val_accuracy: 0.8887 - lr: 0.0010 - 7s/epoch - 27ms/step
+Epoch 30/128
+261/261 - 7s - loss: 0.2390 - accuracy: 0.9108 - val_loss: 0.4396 - val_accuracy: 0.8775 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 31/128
+261/261 - 7s - loss: 0.2367 - accuracy: 0.9127 - val_loss: 0.3126 - val_accuracy: 0.8802 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 32/128
+261/261 - 7s - loss: 0.2363 - accuracy: 0.9120 - val_loss: 0.2924 - val_accuracy: 0.8940 - lr: 0.0010 - 7s/epoch - 27ms/step
+Epoch 33/128
+261/261 - 7s - loss: 0.2347 - accuracy: 0.9128 - val_loss: 0.2881 - val_accuracy: 0.8956 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 34/128
+261/261 - 7s - loss: 0.2350 - accuracy: 0.9124 - val_loss: 0.3123 - val_accuracy: 0.8748 - lr: 0.0010 - 7s/epoch - 27ms/step
+Epoch 35/128
+261/261 - 7s - loss: 0.2312 - accuracy: 0.9135 - val_loss: 0.2949 - val_accuracy: 0.8953 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 36/128
+261/261 - 7s - loss: 0.2328 - accuracy: 0.9136 - val_loss: 0.3206 - val_accuracy: 0.8744 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 37/128
+261/261 - 7s - loss: 0.2304 - accuracy: 0.9143 - val_loss: 0.3310 - val_accuracy: 0.8925 - lr: 0.0010 - 7s/epoch - 26ms/step
+Epoch 38/128
+261/261 - 7s - loss: 0.2292 - accuracy: 0.9147 - val_loss: 0.3032 - val_accuracy: 0.8946 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 39/128
+261/261 - 7s - loss: 0.2266 - accuracy: 0.9167 - val_loss: 0.3747 - val_accuracy: 0.8536 - lr: 0.0010 - 7s/epoch - 27ms/step
+Epoch 40/128
+261/261 - 7s - loss: 0.2257 - accuracy: 0.9160 - val_loss: 0.2966 - val_accuracy: 0.8948 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 41/128
+261/261 - 8s - loss: 0.2244 - accuracy: 0.9158 - val_loss: 0.3004 - val_accuracy: 0.8937 - lr: 0.0010 - 8s/epoch - 29ms/step
+Epoch 42/128
+261/261 - 7s - loss: 0.2230 - accuracy: 0.9167 - val_loss: 0.2946 - val_accuracy: 0.8938 - lr: 0.0010 - 7s/epoch - 27ms/step
+Epoch 43/128
+261/261 - 7s - loss: 0.2222 - accuracy: 0.9180 - val_loss: 0.3291 - val_accuracy: 0.8905 - lr: 0.0010 - 7s/epoch - 28ms/step
+Epoch 44/128
+261/261 - 7s - loss: 0.2076 - accuracy: 0.9242 - val_loss: 0.2771 - val_accuracy: 0.8959 - lr: 1.0000e-04 - 7s/epoch - 27ms/step
+Epoch 45/128
+261/261 - 7s - loss: 0.2056 - accuracy: 0.9244 - val_loss: 0.2797 - val_accuracy: 0.8945 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 46/128
+261/261 - 7s - loss: 0.2053 - accuracy: 0.9250 - val_loss: 0.2804 - val_accuracy: 0.8963 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 47/128
+261/261 - 7s - loss: 0.2042 - accuracy: 0.9250 - val_loss: 0.2813 - val_accuracy: 0.8968 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 48/128
+261/261 - 7s - loss: 0.2034 - accuracy: 0.9257 - val_loss: 0.2839 - val_accuracy: 0.8921 - lr: 1.0000e-04 - 7s/epoch - 29ms/step
+Epoch 49/128
+261/261 - 7s - loss: 0.2028 - accuracy: 0.9254 - val_loss: 0.2824 - val_accuracy: 0.8932 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 50/128
+261/261 - 7s - loss: 0.2029 - accuracy: 0.9249 - val_loss: 0.2852 - val_accuracy: 0.8930 - lr: 1.0000e-04 - 7s/epoch - 27ms/step
+Epoch 51/128
+261/261 - 7s - loss: 0.2031 - accuracy: 0.9258 - val_loss: 0.2815 - val_accuracy: 0.8950 - lr: 1.0000e-04 - 7s/epoch - 29ms/step
+Epoch 52/128
+261/261 - 7s - loss: 0.2021 - accuracy: 0.9267 - val_loss: 0.2869 - val_accuracy: 0.8960 - lr: 1.0000e-04 - 7s/epoch - 27ms/step
+Epoch 53/128
+261/261 - 8s - loss: 0.2015 - accuracy: 0.9262 - val_loss: 0.2824 - val_accuracy: 0.8967 - lr: 1.0000e-04 - 8s/epoch - 30ms/step
+Epoch 54/128
+261/261 - 7s - loss: 0.2026 - accuracy: 0.9247 - val_loss: 0.2877 - val_accuracy: 0.8921 - lr: 1.0000e-04 - 7s/epoch - 27ms/step
+Epoch 55/128
+261/261 - 7s - loss: 0.2025 - accuracy: 0.9257 - val_loss: 0.2853 - val_accuracy: 0.8950 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 56/128
+261/261 - 7s - loss: 0.2023 - accuracy: 0.9252 - val_loss: 0.2831 - val_accuracy: 0.8943 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 57/128
+261/261 - 7s - loss: 0.2010 - accuracy: 0.9269 - val_loss: 0.2850 - val_accuracy: 0.8954 - lr: 1.0000e-04 - 7s/epoch - 27ms/step
+Epoch 58/128
+261/261 - 7s - loss: 0.2012 - accuracy: 0.9258 - val_loss: 0.2837 - val_accuracy: 0.8944 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 59/128
+261/261 - 7s - loss: 0.2005 - accuracy: 0.9254 - val_loss: 0.2845 - val_accuracy: 0.8959 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 60/128
+261/261 - 7s - loss: 0.2018 - accuracy: 0.9262 - val_loss: 0.2861 - val_accuracy: 0.8915 - lr: 1.0000e-04 - 7s/epoch - 26ms/step
+Epoch 61/128
+261/261 - 7s - loss: 0.2003 - accuracy: 0.9266 - val_loss: 0.2867 - val_accuracy: 0.8955 - lr: 1.0000e-04 - 7s/epoch - 27ms/step
+Epoch 62/128
+261/261 - 8s - loss: 0.2020 - accuracy: 0.9259 - val_loss: 0.2871 - val_accuracy: 0.8929 - lr: 1.0000e-04 - 8s/epoch - 30ms/step
+Epoch 63/128
+261/261 - 7s - loss: 0.1996 - accuracy: 0.9270 - val_loss: 0.2829 - val_accuracy: 0.8954 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 64/128
+261/261 - 7s - loss: 0.1998 - accuracy: 0.9264 - val_loss: 0.2861 - val_accuracy: 0.8952 - lr: 1.0000e-04 - 7s/epoch - 29ms/step
+Epoch 65/128
+261/261 - 7s - loss: 0.1993 - accuracy: 0.9259 - val_loss: 0.2883 - val_accuracy: 0.8972 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 66/128
+261/261 - 7s - loss: 0.1991 - accuracy: 0.9262 - val_loss: 0.2864 - val_accuracy: 0.8968 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 67/128
+261/261 - 8s - loss: 0.1988 - accuracy: 0.9271 - val_loss: 0.2860 - val_accuracy: 0.8930 - lr: 1.0000e-04 - 8s/epoch - 29ms/step
+Epoch 68/128
+261/261 - 7s - loss: 0.1990 - accuracy: 0.9260 - val_loss: 0.2865 - val_accuracy: 0.8954 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 69/128
+261/261 - 7s - loss: 0.1991 - accuracy: 0.9266 - val_loss: 0.2878 - val_accuracy: 0.8962 - lr: 1.0000e-04 - 7s/epoch - 29ms/step
+Epoch 70/128
+261/261 - 7s - loss: 0.1986 - accuracy: 0.9270 - val_loss: 0.2944 - val_accuracy: 0.8905 - lr: 1.0000e-04 - 7s/epoch - 27ms/step
+Epoch 71/128
+261/261 - 7s - loss: 0.1989 - accuracy: 0.9261 - val_loss: 0.2875 - val_accuracy: 0.8926 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 72/128
+261/261 - 7s - loss: 0.1980 - accuracy: 0.9273 - val_loss: 0.2868 - val_accuracy: 0.8933 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 73/128
+261/261 - 7s - loss: 0.1979 - accuracy: 0.9276 - val_loss: 0.2878 - val_accuracy: 0.8957 - lr: 1.0000e-04 - 7s/epoch - 27ms/step
+Epoch 74/128
+261/261 - 7s - loss: 0.1982 - accuracy: 0.9267 - val_loss: 0.2884 - val_accuracy: 0.8945 - lr: 1.0000e-04 - 7s/epoch - 29ms/step
+Epoch 75/128
+261/261 - 7s - loss: 0.1982 - accuracy: 0.9275 - val_loss: 0.2906 - val_accuracy: 0.8945 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 76/128
+261/261 - 7s - loss: 0.1973 - accuracy: 0.9271 - val_loss: 0.2907 - val_accuracy: 0.8899 - lr: 1.0000e-04 - 7s/epoch - 26ms/step
+Epoch 77/128
+261/261 - 6s - loss: 0.1971 - accuracy: 0.9277 - val_loss: 0.2885 - val_accuracy: 0.8934 - lr: 1.0000e-04 - 6s/epoch - 23ms/step
+Epoch 78/128
+261/261 - 5s - loss: 0.1966 - accuracy: 0.9269 - val_loss: 0.2876 - val_accuracy: 0.8959 - lr: 1.0000e-04 - 5s/epoch - 21ms/step
+Epoch 79/128
+261/261 - 5s - loss: 0.1969 - accuracy: 0.9282 - val_loss: 0.2889 - val_accuracy: 0.8902 - lr: 1.0000e-04 - 5s/epoch - 20ms/step
+Epoch 80/128
+261/261 - 6s - loss: 0.1961 - accuracy: 0.9279 - val_loss: 0.2911 - val_accuracy: 0.8938 - lr: 1.0000e-04 - 6s/epoch - 22ms/step
+Epoch 81/128
+261/261 - 5s - loss: 0.1962 - accuracy: 0.9271 - val_loss: 0.2924 - val_accuracy: 0.8914 - lr: 1.0000e-04 - 5s/epoch - 20ms/step
+Epoch 82/128
+261/261 - 5s - loss: 0.1975 - accuracy: 0.9268 - val_loss: 0.2907 - val_accuracy: 0.8936 - lr: 1.0000e-04 - 5s/epoch - 21ms/step
+Epoch 83/128
+261/261 - 6s - loss: 0.1959 - accuracy: 0.9276 - val_loss: 0.2895 - val_accuracy: 0.8930 - lr: 1.0000e-04 - 6s/epoch - 21ms/step
+Epoch 84/128
+261/261 - 5s - loss: 0.1958 - accuracy: 0.9278 - val_loss: 0.2902 - val_accuracy: 0.8934 - lr: 1.0000e-04 - 5s/epoch - 20ms/step
+Epoch 85/128
+261/261 - 5s - loss: 0.1955 - accuracy: 0.9277 - val_loss: 0.2891 - val_accuracy: 0.8955 - lr: 1.0000e-04 - 5s/epoch - 20ms/step
+Epoch 86/128
+261/261 - 6s - loss: 0.1958 - accuracy: 0.9278 - val_loss: 0.2931 - val_accuracy: 0.8917 - lr: 1.0000e-04 - 6s/epoch - 22ms/step
+Epoch 87/128
+261/261 - 5s - loss: 0.1956 - accuracy: 0.9274 - val_loss: 0.2958 - val_accuracy: 0.8945 - lr: 1.0000e-04 - 5s/epoch - 20ms/step
+Epoch 88/128
+261/261 - 5s - loss: 0.1956 - accuracy: 0.9275 - val_loss: 0.2912 - val_accuracy: 0.8945 - lr: 1.0000e-04 - 5s/epoch - 20ms/step
+Epoch 89/128
+261/261 - 7s - loss: 0.1957 - accuracy: 0.9280 - val_loss: 0.2944 - val_accuracy: 0.8896 - lr: 1.0000e-04 - 7s/epoch - 26ms/step
+Epoch 90/128
+261/261 - 7s - loss: 0.1944 - accuracy: 0.9280 - val_loss: 0.2937 - val_accuracy: 0.8909 - lr: 1.0000e-04 - 7s/epoch - 26ms/step
+Epoch 91/128
+261/261 - 7s - loss: 0.1952 - accuracy: 0.9277 - val_loss: 0.2902 - val_accuracy: 0.8941 - lr: 1.0000e-04 - 7s/epoch - 27ms/step
+Epoch 92/128
+261/261 - 7s - loss: 0.1956 - accuracy: 0.9278 - val_loss: 0.2901 - val_accuracy: 0.8935 - lr: 1.0000e-04 - 7s/epoch - 28ms/step
+Epoch 93/128
+261/261 - 7s - loss: 0.1943 - accuracy: 0.9284 - val_loss: 0.2905 - val_accuracy: 0.8931 - lr: 1.0000e-04 - 7s/epoch - 26ms/step
+Epoch 94/128
+261/261 - 7s - loss: 0.1937 - accuracy: 0.9277 - val_loss: 0.2918 - val_accuracy: 0.8913 - lr: 1.0000e-04 - 7s/epoch - 26ms/step
+Epoch 95/128
+261/261 - 7s - loss: 0.1945 - accuracy: 0.9285 - val_loss: 0.2909 - val_accuracy: 0.8919 - lr: 1.0000e-04 - 7s/epoch - 27ms/step
+/data/env/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 6, Total Ops 34, % non-converted = 17.65 %
+ * 6 ARITH ops
+
+- arith.constant:    6 occurrences  (i32: 6)
+
+
+
+  (uq_8: 3)
+  (f32: 1)
+  (uq_8: 2)
+  (uq_8: 2)
+  (uq_8: 1)
+  (i32: 1)
+  (uq_8: 5, uq_32: 5)
+  (uq_8: 1)
+  (uq_8: 1)
+  (i32: 1)
+  (uq_8: 1)
+  (i32: 1)
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+BASELINE small run 31: params=11070 val=89.72% test=90.02% flash=20.9KB epochs=95

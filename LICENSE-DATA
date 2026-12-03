@@ -1,0 +1,26 @@
+Copyright (c) 2026 The authors
+
+The generated research artifacts of this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This covers:
+  results/                          experiment results, trained models (Keras, TFLite and C arrays), training logs,
+                                    tables and figures
+  hardware/traces/                  raw power traces recorded on the Arduino Nano 33 BLE
+  hardware/per_path_measurements.json, hardware/measurements.json
+  hardware/maxpool/accuracy_check.json
+  hardware/ram_bench/*.txt            on-board RAM (tensor arena) measurements
+  hardware/ts_bench/*.txt             on-board cost of the temperature scaling
+  hardware/firmware/*/models.h       the measured models as C arrays
+
+You may share and adapt them for any purpose, provided you give appropriate credit (cite the paper), provide a link
+to the license, and indicate if changes were made.
+
+The source code (all *.py, *.sh, *.ino and configuration files) is licensed under the MIT License (see LICENSE).
+
+The dataset used to train and evaluate the models is NOT part of this repository and is not covered by these
+licenses (see data/README.md). The trained models and results are derived from the IEEE Dataport dataset
+"IQ samples of LTE, 5G NR, Wi-Fi, ITS-G5, and C-V2X PC5" by M. Girmay and A. Shahid (2023,
+https://doi.org/10.21227/72qq-z464), which is distributed under CC BY; reuse of these artifacts should also credit
+that dataset.

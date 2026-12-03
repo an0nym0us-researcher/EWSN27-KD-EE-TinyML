@@ -1,0 +1,16 @@
+{
+  "config": "q",
+  "omega_early": null,
+  "use_qat": true,
+  "run_id": 5005,
+  "split": "60/20/20",
+  "gpu": 1,
+  "monitor": "val_accuracy",
+  "validation_front_acc": null,
+  "validation_back_acc": 0.9309009009009009,
+  "best_history_monitored_val_acc": 0.9309008717536926,
+  "last_epoch_monitored_val_acc": 0.9278829097747803,
+  "epochs_run": 38,
+  "params": 61346,
+  "elapsed_seconds": 464.1563231945038
+}

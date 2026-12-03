@@ -1,0 +1,35 @@
+{
+ "sampling_period_s": 6.144e-05,
+ "note": "early-exit head exported with MAX_POOL_2D",
+ "paths": {
+  "static": {
+   "n": 96,
+   "latency_ms": 74.6048,
+   "energy_mJ": 2.588535374410455,
+   "energy_mJ_uncorrected": 2.3829421332562046,
+   "latency_ms_std": 0.045633391283138654,
+   "energy_mJ_std": 0.005174951620049228,
+   "power_mW": 34.696624954264614
+  },
+  "early_exit_path": {
+   "n": 116,
+   "latency_ms": 47.644071724137945,
+   "energy_mJ": 1.670173904289915,
+   "energy_mJ_uncorrected": 1.4634823770623817,
+   "latency_ms_std": 0.04520103432360639,
+   "energy_mJ_std": 0.004016715581612242,
+   "power_mW": 35.05522158432023
+  },
+  "final_exit_path": {
+   "n": 96,
+   "latency_ms": 86.26112,
+   "energy_mJ": 2.9984697359817147,
+   "energy_mJ_uncorrected": 2.791774459994049,
+   "latency_ms_std": 0.06840219879506962,
+   "energy_mJ_std": 0.004568513275163174,
+   "power_mW": 34.760373714119204
+  }
+ },
+ "lag_samples": 155,
+ "lag_ms": 9.5232
+}

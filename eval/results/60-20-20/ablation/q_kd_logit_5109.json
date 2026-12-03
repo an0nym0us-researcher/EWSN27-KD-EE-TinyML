@@ -1,0 +1,16 @@
+{
+  "config": "q_kd_logit",
+  "omega_early": null,
+  "use_qat": true,
+  "run_id": 5109,
+  "split": "60/20/20",
+  "gpu": 0,
+  "monitor": "val_acc",
+  "validation_front_acc": null,
+  "validation_back_acc": 0.9306306306306307,
+  "best_history_monitored_val_acc": 0.930630624294281,
+  "last_epoch_monitored_val_acc": 0.9288738965988159,
+  "epochs_run": 46,
+  "params": 61346,
+  "elapsed_seconds": 671.6789183616638
+}

@@ -1,0 +1,2002 @@
+[
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "1"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/1/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "1"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/1/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "1"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/1/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "1"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/1/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "2"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/2/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "2"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/2/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "2"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/2/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "2"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/2/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "3"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/3/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "3"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/3/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "3"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/3/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "3"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/3/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "4"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/4/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "4"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/4/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "4"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/4/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "4"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/4/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "5"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/5/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "5"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/5/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "5"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/5/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "5"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/5/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "6"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/6/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "6"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/6/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "6"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/6/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "6"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/6/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "7"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/7/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "7"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/7/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "7"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/7/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "7"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/7/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "8"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/8/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "8"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/8/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "8"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/8/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "8"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/8/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "9"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/9/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "9"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/9/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "9"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/9/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "9"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/9/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "10"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/10/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "10"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/10/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "10"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/10/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "10"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/10/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "11"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/11/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "11"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/11/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "11"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/11/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "11"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/11/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "12"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/12/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "12"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/12/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "12"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/12/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "12"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/12/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "13"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/13/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "13"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/13/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "13"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/13/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "13"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/13/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "14"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/14/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "14"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/14/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "14"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/14/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "14"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/14/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "15"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/15/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "15"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/15/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "15"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/15/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "15"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/15/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "16"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/16/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "16"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/16/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "16"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/16/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "16"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/16/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "17"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/17/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "17"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/17/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "17"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/17/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "17"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/17/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "18"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/18/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "18"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/18/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "18"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/18/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "18"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/18/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "19"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/19/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "19"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/19/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "19"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/19/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "19"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/19/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "20"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/20/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "20"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/20/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "20"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/20/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "20"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/20/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "21"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/21/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "21"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/21/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "21"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/21/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "21"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/21/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "22"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/22/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "22"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/22/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "22"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/22/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "22"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/22/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "23"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/23/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "23"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/23/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "23"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/23/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "23"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/23/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "24"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/24/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "24"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/24/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "24"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/24/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "24"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/24/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "25"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/25/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "25"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/25/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "25"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/25/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "25"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/25/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "26"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/26/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "26"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/26/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "26"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/26/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "26"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/26/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "27"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/27/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "27"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/27/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "27"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/27/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "27"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/27/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "28"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/28/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "28"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/28/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "28"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/28/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "28"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/28/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "29"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/29/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "29"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/29/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "29"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/29/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "29"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/29/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "30"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/30/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "30"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/30/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "30"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/30/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "30"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/30/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "31"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/31/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "31"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/31/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "31"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/31/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "31"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/31/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "32"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/32/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "32"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/32/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "32"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/32/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "32"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/32/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "33"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/33/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "33"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/33/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "33"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/33/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "33"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/33/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "34"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/34/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "34"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/34/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "34"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/34/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "34"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/34/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "35"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/35/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "35"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/35/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "35"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/35/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "35"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/35/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "36"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/36/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "36"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/36/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "36"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/36/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "36"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/36/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "37"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/37/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "37"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/37/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "37"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/37/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "37"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/37/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "38"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/38/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "38"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/38/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "38"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/38/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "38"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/38/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "39"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/39/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "39"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/39/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "39"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/39/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "39"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/39/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "40"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/40/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "40"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/40/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "40"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/40/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "40"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/40/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "41"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/41/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "41"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/41/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "41"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/41/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "41"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/41/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "42"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/42/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "42"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/42/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "42"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/42/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "42"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/42/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "43"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/43/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "43"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/43/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "43"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/43/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "43"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/43/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "44"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/44/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "44"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/44/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "44"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/44/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "44"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/44/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "45"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/45/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "45"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/45/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "45"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/45/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "45"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/45/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "46"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/46/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "46"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/46/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "46"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/46/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "46"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/46/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "47"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/47/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "47"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/47/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "47"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/47/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "47"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/47/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "48"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/48/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "48"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/48/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "48"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/48/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "48"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/48/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "49"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/49/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "49"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/49/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "49"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/49/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "49"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/49/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "D",
+   "--run",
+   "50"
+  ],
+  "out": "/data/results/60-20-20/topologies/D/50/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "A",
+   "--run",
+   "50"
+  ],
+  "out": "/data/results/60-20-20/topologies/A/50/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "B",
+   "--run",
+   "50"
+  ],
+  "out": "/data/results/60-20-20/topologies/B/50/result.json"
+ },
+ {
+  "cmd": [
+   "training/topologies/train_topology.py",
+   "--topology",
+   "C",
+   "--run",
+   "50"
+  ],
+  "out": "/data/results/60-20-20/topologies/C/50/result.json"
+ }
+]

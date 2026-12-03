@@ -1,0 +1,18 @@
+{
+  "config": "kd_asym",
+  "omega_early": 1.5,
+  "use_qat": true,
+  "run_id": 2013,
+  "split": "60/20/20",
+  "gpu": 1,
+  "monitor": "val_front_model_accuracy",
+  "validation_front_acc": 0.8267567567567567,
+  "validation_back_acc": 0.9288738738738739,
+  "best_history_monitored_val_acc": 0.8267567753791809,
+  "last_epoch_monitored_val_acc": 0.8225675821304321,
+  "epochs_run": 81,
+  "params": 62138,
+  "elapsed_seconds": 1206.0996930599213,
+  "last_epoch_validation_front_acc": 0.8225675821304321,
+  "last_epoch_validation_back_acc": 0.9290990829467773
+}

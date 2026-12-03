@@ -1,0 +1,4876 @@
+[
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3000"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3000.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2000"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2000.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1000"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1000.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4100",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4100.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4125",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4125.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4175",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4175.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4200",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4200.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5000"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5000.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5200"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5200.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3001"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3001.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2001"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2001.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1001"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1001.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4101",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4101.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4126",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4126.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4176",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4176.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4201",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4201.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5001"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5001.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5201"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5201.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3002"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3002.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2002"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2002.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1002"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1002.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4127",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4127.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4177",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4177.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4202",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4202.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5002"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5002.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5202"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5202.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3003"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3003.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2003"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2003.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1003"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1003.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4128",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4128.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4178",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4178.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4203",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4203.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5003"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5003.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5203"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5203.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3004"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3004.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2004"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2004.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1004"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1004.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4129",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4129.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4179",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4179.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4204",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4204.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5004"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5004.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5204"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5204.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2005"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2005.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1005"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1005.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4130",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4130.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4180",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4180.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4205",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4205.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5005"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5005.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5205"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5205.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2006"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2006.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1006"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1006.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4131",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4131.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4181",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4181.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4206",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4206.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5006"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5006.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5206"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5206.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2007"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2007.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1007"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1007.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4132",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4132.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4182",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4182.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4207",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4207.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5007"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5007.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5207"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5207.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2008"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2008.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1008"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1008.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4133",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4133.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4183",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4183.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4208",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4208.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5008"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5008.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5208"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5208.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2009"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2009.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1009"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1009.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4134",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4134.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4184",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4184.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4209",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4209.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5009"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5009.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5209"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5209.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2010"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2010.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1010"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1010.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4185",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4185.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2011"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2011.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1011"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1011.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4186",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4186.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2012"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2012.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_sym",
+   "--run-id",
+   "1012"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_sym_1012.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4187",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4187.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2013"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2013.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4188",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4188.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2014"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2014.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4189",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4189.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2015"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2015.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4190",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4190.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2016"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2016.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4191",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4191.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2017"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2017.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4192",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4192.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2018"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2018.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4193",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4193.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2019"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2019.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4194",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4194.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2020"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2020.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4300",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4300.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2021"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2021.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4301",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4301.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2022"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2022.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4302",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4302.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2023"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2023.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4303",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4303.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2024"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2024.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4304",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4304.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2025"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2025.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4305",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4305.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2026"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2026.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4306",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4306.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2027"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2027.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4307",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4307.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2028"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2028.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4308",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4308.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2029"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2029.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4309",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4309.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2030"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2030.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4310",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4310.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2031"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2031.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4311",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4311.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2032"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2032.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4312",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4312.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2033"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2033.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4313",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4313.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2034"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2034.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4314",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4314.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2035"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2035.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4315",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4315.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2036"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2036.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4316",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4316.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2037"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2037.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "4317",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_4317.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5100"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5100.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5101"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5101.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5102"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5102.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5103"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5103.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5104"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5104.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5105"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5105.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5106"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5106.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5107"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5107.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5108"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5108.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5109"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5109.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6100",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6100.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6125",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6125.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6200",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6200.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6101",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6101.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6126",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6126.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6201",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6201.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6102",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6102.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6127",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6127.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6202",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6202.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6103",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6103.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6128",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6128.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6203",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6203.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6104",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6104.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6129",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6129.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6204",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6204.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6105",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6105.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6130",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6130.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6205",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6205.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6106",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6106.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6131",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6131.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6206",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6206.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6107",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6107.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6132",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6132.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6207",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6207.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6108",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6108.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6133",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6133.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6208",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6208.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6109",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6109.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6134",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6134.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6209",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6209.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6110",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6110.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6135",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6135.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6210",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6210.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6111",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6111.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6136",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6136.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6211",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6211.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6112",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6112.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6137",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6137.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6212",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6212.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6113",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6113.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6138",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6138.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6213",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6213.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6114",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6114.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6139",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6139.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6214",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6214.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6115",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6115.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6140",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6140.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6215",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6215.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6116",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6116.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6141",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6141.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6216",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6216.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6117",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6117.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6142",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6142.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6217",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6217.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6118",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6118.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6143",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6143.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6218",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6218.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6119",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6119.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6144",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6144.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6219",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6219.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6120",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6120.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6145",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6145.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6220",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6220.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6121",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6121.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6146",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6146.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6221",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6221.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6122",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6122.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6147",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6147.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6222",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6222.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6148",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6148.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6223",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6223.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6149",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6149.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6224",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6224.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6150",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6150.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6225",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6225.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6151",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6151.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6226",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6226.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6152",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6152.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6227",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6227.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5010"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5010.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5110"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5110.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5210"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5210.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6300",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6300.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2038"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2038.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3005"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3005.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6153",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6153.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6400",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6400.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6228",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6228.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5011"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5011.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5111"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5111.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5211"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5211.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6301",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6301.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2039"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2039.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3006"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3006.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6154",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6154.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6401",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6401.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6229",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6229.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5012"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5012.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5112"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5112.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5212"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5212.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6302",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6302.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2040"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2040.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3007"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3007.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6155",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6155.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6402",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6402.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6230",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6230.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5013"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5013.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5113"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5113.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5213"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5213.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6303",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6303.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2041"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2041.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3008"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3008.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6156",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6156.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6403",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6403.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6231",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6231.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5014"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5014.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5114"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5114.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5214"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5214.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6304",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6304.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2042"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2042.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3009"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3009.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6157",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6157.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6404",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6404.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6232",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6232.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5015"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5015.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5115"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5115.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5215"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5215.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6305",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6305.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2043"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2043.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3010"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3010.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6158",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6158.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6405",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6405.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6233",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6233.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5016"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5016.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5116"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5116.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5216"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5216.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6306",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6306.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2044"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2044.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3011"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3011.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6159",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6159.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6406",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6406.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6234",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6234.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5017"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5017.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5117"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5117.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5217"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5217.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6307",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6307.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2045"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2045.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3012"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3012.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6160",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6160.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6407",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6407.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6235",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6235.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5018"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5018.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5118"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5118.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5218"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5218.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6308",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6308.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2046"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2046.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3013"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3013.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6161",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6161.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6408",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6408.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6236",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6236.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5019"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5019.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5119"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5119.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5219"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5219.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6309",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6309.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2047"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2047.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3014"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3014.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6162",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6162.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6409",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6409.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6237",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6237.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5020"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5020.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5120"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5120.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5220"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5220.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6310",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6310.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2048"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2048.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3015"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3015.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6163",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6163.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6410",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6410.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6238",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6238.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5021"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5021.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5121"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5121.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5221"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5221.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6311",
+   "--omega-early",
+   "1.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6311.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "kd_asym",
+   "--run-id",
+   "2049"
+  ],
+  "out": "/data/results/60-20-20/ablation/kd_asym_2049.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3016"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3016.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6164",
+   "--omega-early",
+   "1.25"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6164.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6411",
+   "--omega-early",
+   "1.75"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6411.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "omega",
+   "--run-id",
+   "6239",
+   "--omega-early",
+   "2.0"
+  ],
+  "out": "/data/results/60-20-20/ablation/omega_6239.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5022"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5022.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5122"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5122.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5222"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5222.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3017"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3017.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5023"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5023.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5123"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5123.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5223"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5223.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3018"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3018.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5024"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5024.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5124"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5124.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5224"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5224.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3019"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3019.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5025"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5025.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5125"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5125.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5225"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5225.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3020"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3020.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5026"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5026.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5126"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5126.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5226"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5226.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3021"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3021.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5027"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5027.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5127"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5127.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5227"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5227.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3022"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3022.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5028"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5028.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5128"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5128.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5228"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5228.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3023"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3023.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5029"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5029.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5129"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5129.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5229"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5229.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3024"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3024.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5030"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5030.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5130"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5130.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5230"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5230.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3025"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3025.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5031"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5031.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5131"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5131.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5231"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5231.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3026"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3026.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5032"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5032.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5132"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5132.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5232"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5232.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3027"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3027.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5033"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5033.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5133"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5133.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5233"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5233.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3028"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3028.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5034"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5034.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5134"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5134.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5234"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5234.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3029"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3029.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5035"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5035.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5135"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5135.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5235"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5235.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3030"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3030.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5036"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5036.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5136"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5136.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5236"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5236.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3031"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3031.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5037"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5037.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5137"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5137.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5237"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5237.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3032"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3032.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5038"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5038.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5138"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5138.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5238"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5238.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3033"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3033.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5039"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5039.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5139"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5139.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5239"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5239.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3034"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3034.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5040"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5040.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5140"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5140.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5240"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5240.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3035"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3035.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5041"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5041.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5141"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5141.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5241"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5241.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3036"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3036.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5042"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5042.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5142"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5142.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5242"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5242.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3037"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3037.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5043"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5043.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5143"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5143.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5243"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5243.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3038"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3038.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5044"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5044.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5144"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5144.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5244"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5244.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3039"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3039.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5045"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5045.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5145"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5145.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5245"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5245.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3040"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3040.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5046"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5046.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5146"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5146.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5246"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5246.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3041"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3041.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5047"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5047.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5147"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5147.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5247"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5247.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3042"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3042.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5048"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5048.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5148"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5148.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5248"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5248.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3043"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3043.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q",
+   "--run-id",
+   "5049"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_5049.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_kd_logit",
+   "--run-id",
+   "5149"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_kd_logit_5149.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "q_ee",
+   "--run-id",
+   "5249"
+  ],
+  "out": "/data/results/60-20-20/ablation/q_ee_5249.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3044"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3044.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3045"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3045.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3046"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3046.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3047"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3047.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3048"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3048.json"
+ },
+ {
+  "cmd": [
+   "training/ablation/train_ablation.py",
+   "--config",
+   "float32",
+   "--run-id",
+   "3049"
+  ],
+  "out": "/data/results/60-20-20/ablation/float32_3049.json"
+ }
+]

@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+
+# eval: data and scratch directories when KDEE_DATA points inside the repository
+/eval/raw/
+/eval/cache/
+/eval/locks/
+/eval/results/60-20-20/raw/
+job-*.yaml
+
+# No dataset sample may be published: generated test data for the boards
+test_dataset.h
+sample_data*.h
+
+# concept: dataset, intermediate arrays and everything the notebooks write
+/concept/data/*.mat
+*.npy
+/concept/models/**/*.h5
+/concept/**/results/
+/concept/**/resuults/
+/concept/3_topologies/*.h5
+/concept/arduino/**/*.h
+
+# raw power traces (239 MB): published as the release asset hardware-traces.zip
+/eval/hardware/traces/*.csv.gz

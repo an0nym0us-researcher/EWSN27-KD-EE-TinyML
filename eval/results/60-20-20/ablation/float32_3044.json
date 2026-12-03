@@ -1,0 +1,18 @@
+{
+  "config": "float32",
+  "omega_early": 1.5,
+  "use_qat": false,
+  "run_id": 3044,
+  "split": "60/20/20",
+  "gpu": 0,
+  "monitor": "val_front_model_accuracy",
+  "validation_front_acc": 0.8372072072072072,
+  "validation_back_acc": 0.9332432432432433,
+  "best_history_monitored_val_acc": 0.8372071981430054,
+  "last_epoch_monitored_val_acc": 0.8372071981430054,
+  "epochs_run": 128,
+  "params": 61772,
+  "elapsed_seconds": 806.0818903446198,
+  "last_epoch_validation_front_acc": 0.8372071981430054,
+  "last_epoch_validation_back_acc": 0.9332432150840759
+}

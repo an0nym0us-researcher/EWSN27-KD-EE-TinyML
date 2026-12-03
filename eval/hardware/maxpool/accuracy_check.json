@@ -1,0 +1,52 @@
+{
+ "reduce_max_quantization": {
+  "in_shape": [
+   1,
+   1,
+   109,
+   16
+  ],
+  "out_shape": [
+   1,
+   16
+  ],
+  "in_scale": 0.43171507120132446,
+  "in_zp": -128,
+  "out_scale": 0.43171507120132446,
+  "out_zp": -128
+ },
+ "original": {
+  "T_c": 2.900053534911486,
+  "tau_star": 0.6,
+  "val_ee_acc": 81.8018018018018,
+  "test_ee_acc": 81.72972972972973,
+  "test_final_acc": 93.19369369369369,
+  "test_system_acc": 90.41891891891892,
+  "test_final_share": 23.54954954954955
+ },
+ "patched": {
+  "T_c": 2.900053534911486,
+  "tau_star": 0.6,
+  "val_ee_acc": 81.8018018018018,
+  "test_ee_acc": 81.72972972972973,
+  "test_final_acc": 93.19369369369369,
+  "test_system_acc": 90.41891891891892,
+  "test_final_share": 23.54954954954955
+ },
+ "published_run5": {
+  "T_c": 2.900053534911486,
+  "tau_star": 0.6,
+  "test_system_acc": 90.40990990990991,
+  "test_final_share": 23.54954954954955,
+  "test_ee_acc": 81.74774774774775
+ },
+ "test_early_pred_agreement_pct": 100.0,
+ "test_routing_agreement_pct_at_original_tau": 100.0,
+ "test_max_abs_prob_diff": 0.0,
+ "criterion": {
+  "delta_test_ee_pp": 0.0,
+  "delta_test_system_pp": 0.0,
+  "tau_unchanged": true,
+  "maintained": true
+ }
+}

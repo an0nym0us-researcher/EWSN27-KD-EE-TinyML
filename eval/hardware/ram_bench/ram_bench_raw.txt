@@ -1,0 +1,10 @@
+INTERPRETER_OBJECT_BYTES,176
+ARENA,A,front,55832,back,7908,invoke_status,0,0
+ARENA,B,front,15528,back,12132,invoke_status,0,0
+END
+INTERPRETER_OBJECT_BYTES,176
+ARENA,C,front,15816,back,12132,invoke_status,0,0
+ARENA,D,front,15832,back,12132,invoke_status,0,0
+ARENA,Dmeas,front,15832,back,12132,invoke_status,0,0
+ARENA,Dmeas_static,single,17556,invoke_status,0
+END

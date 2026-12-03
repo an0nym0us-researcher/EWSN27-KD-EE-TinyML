@@ -1,0 +1,12 @@
+[
+ {
+  "cmd": [
+   "training/teacher/train_teacher.py",
+   "--split",
+   "60/20/20",
+   "--seed",
+   "33"
+  ],
+  "out": "/data/results/60-20-20/teacher/teacher.json"
+ }
+]

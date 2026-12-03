@@ -1,0 +1,251 @@
+ablation/train_ablation.py --config omega --run-id 6211 --omega-early 2.0
+2026-11-25 22:35:09.372656: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-25 22:35:09.372702: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-25 22:35:09.374074: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+Epoch 1/128
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795646133.811321     351 device_compiler.h:186] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+261/261 - 30s - loss: 12.6161 - student_loss: 2.3539 - distillation_loss: 15.1817 - front_model_accuracy: 0.4000 - back_model_accuracy: 0.8404 - val_student_loss: 2.2763 - val_front_model_accuracy: 0.5784 - val_back_model_accuracy: 0.8996 - lr: 0.0010 - 30s/epoch - 114ms/step
+Epoch 2/128
+261/261 - 15s - loss: 10.6380 - student_loss: 1.5883 - distillation_loss: 12.9004 - front_model_accuracy: 0.6203 - back_model_accuracy: 0.9100 - val_student_loss: 2.0004 - val_front_model_accuracy: 0.6396 - val_back_model_accuracy: 0.9125 - lr: 0.0010 - 15s/epoch - 58ms/step
+Epoch 3/128
+261/261 - 13s - loss: 8.5087 - student_loss: 2.4412 - distillation_loss: 10.0255 - front_model_accuracy: 0.7072 - back_model_accuracy: 0.9158 - val_student_loss: 1.6308 - val_front_model_accuracy: 0.7227 - val_back_model_accuracy: 0.9138 - lr: 0.0010 - 13s/epoch - 50ms/step
+Epoch 4/128
+261/261 - 13s - loss: 5.2901 - student_loss: 1.1521 - distillation_loss: 6.3246 - front_model_accuracy: 0.7486 - back_model_accuracy: 0.9177 - val_student_loss: 1.4963 - val_front_model_accuracy: 0.7536 - val_back_model_accuracy: 0.9215 - lr: 0.0010 - 13s/epoch - 50ms/step
+Epoch 5/128
+261/261 - 13s - loss: 7.0359 - student_loss: 1.4272 - distillation_loss: 8.4381 - front_model_accuracy: 0.7659 - back_model_accuracy: 0.9198 - val_student_loss: 1.4615 - val_front_model_accuracy: 0.7670 - val_back_model_accuracy: 0.9207 - lr: 0.0010 - 13s/epoch - 50ms/step
+Epoch 6/128
+261/261 - 13s - loss: 4.7528 - student_loss: 1.8617 - distillation_loss: 5.4756 - front_model_accuracy: 0.7779 - back_model_accuracy: 0.9212 - val_student_loss: 1.3821 - val_front_model_accuracy: 0.7785 - val_back_model_accuracy: 0.9262 - lr: 0.0010 - 13s/epoch - 51ms/step
+Epoch 7/128
+261/261 - 13s - loss: 4.9890 - student_loss: 1.3333 - distillation_loss: 5.9029 - front_model_accuracy: 0.7835 - back_model_accuracy: 0.9204 - val_student_loss: 1.4836 - val_front_model_accuracy: 0.7846 - val_back_model_accuracy: 0.9154 - lr: 0.0010 - 13s/epoch - 50ms/step
+Epoch 8/128
+261/261 - 15s - loss: 4.3592 - student_loss: 1.2358 - distillation_loss: 5.1400 - front_model_accuracy: 0.7877 - back_model_accuracy: 0.9214 - val_student_loss: 1.3210 - val_front_model_accuracy: 0.7837 - val_back_model_accuracy: 0.9198 - lr: 0.0010 - 15s/epoch - 58ms/step
+Epoch 9/128
+261/261 - 16s - loss: 6.1064 - student_loss: 2.0635 - distillation_loss: 7.1171 - front_model_accuracy: 0.7932 - back_model_accuracy: 0.9222 - val_student_loss: 1.3891 - val_front_model_accuracy: 0.7917 - val_back_model_accuracy: 0.9226 - lr: 0.0010 - 16s/epoch - 61ms/step
+Epoch 10/128
+261/261 - 17s - loss: 4.5690 - student_loss: 1.2120 - distillation_loss: 5.4083 - front_model_accuracy: 0.7961 - back_model_accuracy: 0.9224 - val_student_loss: 1.4192 - val_front_model_accuracy: 0.7918 - val_back_model_accuracy: 0.9260 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 11/128
+261/261 - 17s - loss: 4.9580 - student_loss: 2.1867 - distillation_loss: 5.6508 - front_model_accuracy: 0.7978 - back_model_accuracy: 0.9218 - val_student_loss: 1.3067 - val_front_model_accuracy: 0.7972 - val_back_model_accuracy: 0.9280 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 12/128
+261/261 - 16s - loss: 4.0976 - student_loss: 1.3235 - distillation_loss: 4.7911 - front_model_accuracy: 0.7997 - back_model_accuracy: 0.9230 - val_student_loss: 1.2788 - val_front_model_accuracy: 0.7991 - val_back_model_accuracy: 0.9277 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 13/128
+261/261 - 16s - loss: 5.6868 - student_loss: 1.7815 - distillation_loss: 6.6631 - front_model_accuracy: 0.8027 - back_model_accuracy: 0.9217 - val_student_loss: 1.2449 - val_front_model_accuracy: 0.7980 - val_back_model_accuracy: 0.9271 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 14/128
+261/261 - 16s - loss: 2.7341 - student_loss: 1.1940 - distillation_loss: 3.1191 - front_model_accuracy: 0.8036 - back_model_accuracy: 0.9242 - val_student_loss: 1.3907 - val_front_model_accuracy: 0.7994 - val_back_model_accuracy: 0.9250 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 15/128
+261/261 - 17s - loss: 4.8027 - student_loss: 1.7920 - distillation_loss: 5.5553 - front_model_accuracy: 0.8062 - back_model_accuracy: 0.9271 - val_student_loss: 1.2692 - val_front_model_accuracy: 0.7965 - val_back_model_accuracy: 0.9172 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 16/128
+261/261 - 16s - loss: 3.8637 - student_loss: 1.3638 - distillation_loss: 4.4887 - front_model_accuracy: 0.8075 - back_model_accuracy: 0.9285 - val_student_loss: 1.3052 - val_front_model_accuracy: 0.8030 - val_back_model_accuracy: 0.9268 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 17/128
+261/261 - 16s - loss: 4.2426 - student_loss: 1.0773 - distillation_loss: 5.0339 - front_model_accuracy: 0.8105 - back_model_accuracy: 0.9304 - val_student_loss: 1.2490 - val_front_model_accuracy: 0.8064 - val_back_model_accuracy: 0.9252 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 18/128
+261/261 - 16s - loss: 5.0669 - student_loss: 2.5016 - distillation_loss: 5.7082 - front_model_accuracy: 0.8135 - back_model_accuracy: 0.9306 - val_student_loss: 1.2725 - val_front_model_accuracy: 0.8069 - val_back_model_accuracy: 0.9250 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 19/128
+261/261 - 17s - loss: 2.5714 - student_loss: 1.0396 - distillation_loss: 2.9543 - front_model_accuracy: 0.8162 - back_model_accuracy: 0.9313 - val_student_loss: 1.1942 - val_front_model_accuracy: 0.8099 - val_back_model_accuracy: 0.9260 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 20/128
+261/261 - 13s - loss: 4.5273 - student_loss: 1.5563 - distillation_loss: 5.2701 - front_model_accuracy: 0.8175 - back_model_accuracy: 0.9311 - val_student_loss: 1.1879 - val_front_model_accuracy: 0.8085 - val_back_model_accuracy: 0.9294 - lr: 0.0010 - 13s/epoch - 51ms/step
+Epoch 21/128
+261/261 - 13s - loss: 7.8754 - student_loss: 3.1455 - distillation_loss: 9.0579 - front_model_accuracy: 0.8203 - back_model_accuracy: 0.9310 - val_student_loss: 1.2404 - val_front_model_accuracy: 0.8179 - val_back_model_accuracy: 0.9273 - lr: 0.0010 - 13s/epoch - 50ms/step
+Epoch 22/128
+261/261 - 13s - loss: 2.7593 - student_loss: 1.1575 - distillation_loss: 3.1597 - front_model_accuracy: 0.8221 - back_model_accuracy: 0.9321 - val_student_loss: 1.2302 - val_front_model_accuracy: 0.8165 - val_back_model_accuracy: 0.9297 - lr: 0.0010 - 13s/epoch - 50ms/step
+Epoch 23/128
+261/261 - 16s - loss: 5.1280 - student_loss: 2.3682 - distillation_loss: 5.8180 - front_model_accuracy: 0.8234 - back_model_accuracy: 0.9315 - val_student_loss: 1.2372 - val_front_model_accuracy: 0.8128 - val_back_model_accuracy: 0.9297 - lr: 0.0010 - 16s/epoch - 62ms/step
+Epoch 24/128
+261/261 - 13s - loss: 4.2823 - student_loss: 1.2739 - distillation_loss: 5.0344 - front_model_accuracy: 0.8255 - back_model_accuracy: 0.9318 - val_student_loss: 1.1640 - val_front_model_accuracy: 0.8186 - val_back_model_accuracy: 0.9285 - lr: 0.0010 - 13s/epoch - 49ms/step
+Epoch 25/128
+261/261 - 13s - loss: 2.9813 - student_loss: 1.3457 - distillation_loss: 3.3902 - front_model_accuracy: 0.8249 - back_model_accuracy: 0.9328 - val_student_loss: 1.2013 - val_front_model_accuracy: 0.8232 - val_back_model_accuracy: 0.9265 - lr: 0.0010 - 13s/epoch - 52ms/step
+Epoch 26/128
+261/261 - 15s - loss: 3.6484 - student_loss: 1.9249 - distillation_loss: 4.0793 - front_model_accuracy: 0.8272 - back_model_accuracy: 0.9323 - val_student_loss: 1.2504 - val_front_model_accuracy: 0.8241 - val_back_model_accuracy: 0.9275 - lr: 0.0010 - 15s/epoch - 56ms/step
+Epoch 27/128
+261/261 - 16s - loss: 4.2760 - student_loss: 1.4315 - distillation_loss: 4.9871 - front_model_accuracy: 0.8276 - back_model_accuracy: 0.9325 - val_student_loss: 1.2091 - val_front_model_accuracy: 0.8217 - val_back_model_accuracy: 0.9289 - lr: 0.0010 - 16s/epoch - 61ms/step
+Epoch 28/128
+261/261 - 17s - loss: 3.3439 - student_loss: 1.2601 - distillation_loss: 3.8648 - front_model_accuracy: 0.8294 - back_model_accuracy: 0.9331 - val_student_loss: 1.2376 - val_front_model_accuracy: 0.8242 - val_back_model_accuracy: 0.9295 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 29/128
+261/261 - 16s - loss: 4.3247 - student_loss: 2.2645 - distillation_loss: 4.8397 - front_model_accuracy: 0.8291 - back_model_accuracy: 0.9335 - val_student_loss: 1.2284 - val_front_model_accuracy: 0.8264 - val_back_model_accuracy: 0.9267 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 30/128
+261/261 - 16s - loss: 3.9462 - student_loss: 1.3785 - distillation_loss: 4.5882 - front_model_accuracy: 0.8315 - back_model_accuracy: 0.9340 - val_student_loss: 1.1768 - val_front_model_accuracy: 0.8218 - val_back_model_accuracy: 0.9269 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 31/128
+261/261 - 16s - loss: 5.1473 - student_loss: 1.5436 - distillation_loss: 6.0482 - front_model_accuracy: 0.8305 - back_model_accuracy: 0.9330 - val_student_loss: 1.2366 - val_front_model_accuracy: 0.8200 - val_back_model_accuracy: 0.9285 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 32/128
+261/261 - 17s - loss: 2.8975 - student_loss: 1.2732 - distillation_loss: 3.3036 - front_model_accuracy: 0.8314 - back_model_accuracy: 0.9342 - val_student_loss: 1.2496 - val_front_model_accuracy: 0.8261 - val_back_model_accuracy: 0.9285 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 33/128
+261/261 - 16s - loss: 3.7368 - student_loss: 2.0366 - distillation_loss: 4.1619 - front_model_accuracy: 0.8322 - back_model_accuracy: 0.9342 - val_student_loss: 1.2516 - val_front_model_accuracy: 0.8307 - val_back_model_accuracy: 0.9262 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 34/128
+261/261 - 16s - loss: 3.0223 - student_loss: 1.4392 - distillation_loss: 3.4180 - front_model_accuracy: 0.8321 - back_model_accuracy: 0.9346 - val_student_loss: 1.1163 - val_front_model_accuracy: 0.8241 - val_back_model_accuracy: 0.9277 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 35/128
+261/261 - 17s - loss: 3.2953 - student_loss: 0.9657 - distillation_loss: 3.8778 - front_model_accuracy: 0.8329 - back_model_accuracy: 0.9352 - val_student_loss: 1.2538 - val_front_model_accuracy: 0.8231 - val_back_model_accuracy: 0.9287 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 36/128
+261/261 - 16s - loss: 3.2499 - student_loss: 1.2043 - distillation_loss: 3.7613 - front_model_accuracy: 0.8337 - back_model_accuracy: 0.9345 - val_student_loss: 1.1514 - val_front_model_accuracy: 0.8273 - val_back_model_accuracy: 0.9267 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 37/128
+261/261 - 17s - loss: 2.7379 - student_loss: 0.7812 - distillation_loss: 3.2270 - front_model_accuracy: 0.8340 - back_model_accuracy: 0.9349 - val_student_loss: 1.1104 - val_front_model_accuracy: 0.8258 - val_back_model_accuracy: 0.9286 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 38/128
+261/261 - 16s - loss: 2.2735 - student_loss: 1.1453 - distillation_loss: 2.5556 - front_model_accuracy: 0.8343 - back_model_accuracy: 0.9358 - val_student_loss: 1.2291 - val_front_model_accuracy: 0.8273 - val_back_model_accuracy: 0.9288 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 39/128
+261/261 - 16s - loss: 2.6890 - student_loss: 1.6347 - distillation_loss: 2.9526 - front_model_accuracy: 0.8357 - back_model_accuracy: 0.9363 - val_student_loss: 1.1425 - val_front_model_accuracy: 0.8312 - val_back_model_accuracy: 0.9297 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 40/128
+261/261 - 17s - loss: 3.4004 - student_loss: 1.1719 - distillation_loss: 3.9575 - front_model_accuracy: 0.8345 - back_model_accuracy: 0.9361 - val_student_loss: 1.1141 - val_front_model_accuracy: 0.8277 - val_back_model_accuracy: 0.9289 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 41/128
+261/261 - 17s - loss: 4.7570 - student_loss: 2.5892 - distillation_loss: 5.2989 - front_model_accuracy: 0.8362 - back_model_accuracy: 0.9360 - val_student_loss: 1.2670 - val_front_model_accuracy: 0.8283 - val_back_model_accuracy: 0.9291 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 42/128
+261/261 - 17s - loss: 2.2820 - student_loss: 1.3272 - distillation_loss: 2.5207 - front_model_accuracy: 0.8358 - back_model_accuracy: 0.9361 - val_student_loss: 1.2297 - val_front_model_accuracy: 0.8289 - val_back_model_accuracy: 0.9257 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 43/128
+261/261 - 17s - loss: 4.1651 - student_loss: 1.1082 - distillation_loss: 4.9293 - front_model_accuracy: 0.8368 - back_model_accuracy: 0.9364 - val_student_loss: 1.2254 - val_front_model_accuracy: 0.8258 - val_back_model_accuracy: 0.9275 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 44/128
+261/261 - 17s - loss: 2.7141 - student_loss: 1.5395 - distillation_loss: 3.0078 - front_model_accuracy: 0.8364 - back_model_accuracy: 0.9367 - val_student_loss: 1.0953 - val_front_model_accuracy: 0.8233 - val_back_model_accuracy: 0.9282 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 45/128
+261/261 - 16s - loss: 3.1744 - student_loss: 1.6195 - distillation_loss: 3.5631 - front_model_accuracy: 0.8371 - back_model_accuracy: 0.9369 - val_student_loss: 1.1123 - val_front_model_accuracy: 0.8300 - val_back_model_accuracy: 0.9278 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 46/128
+261/261 - 17s - loss: 4.6880 - student_loss: 2.0462 - distillation_loss: 5.3485 - front_model_accuracy: 0.8374 - back_model_accuracy: 0.9374 - val_student_loss: 1.2340 - val_front_model_accuracy: 0.8309 - val_back_model_accuracy: 0.9298 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 47/128
+261/261 - 17s - loss: 3.2979 - student_loss: 1.2760 - distillation_loss: 3.8034 - front_model_accuracy: 0.8381 - back_model_accuracy: 0.9376 - val_student_loss: 1.1763 - val_front_model_accuracy: 0.8306 - val_back_model_accuracy: 0.9276 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 48/128
+261/261 - 17s - loss: 3.7556 - student_loss: 1.0482 - distillation_loss: 4.4324 - front_model_accuracy: 0.8392 - back_model_accuracy: 0.9375 - val_student_loss: 1.1717 - val_front_model_accuracy: 0.8253 - val_back_model_accuracy: 0.9284 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 49/128
+261/261 - 17s - loss: 2.8266 - student_loss: 1.3636 - distillation_loss: 3.1923 - front_model_accuracy: 0.8385 - back_model_accuracy: 0.9376 - val_student_loss: 1.2272 - val_front_model_accuracy: 0.8318 - val_back_model_accuracy: 0.9292 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 50/128
+261/261 - 17s - loss: 3.2847 - student_loss: 2.8074 - distillation_loss: 3.4040 - front_model_accuracy: 0.8389 - back_model_accuracy: 0.9376 - val_student_loss: 1.1101 - val_front_model_accuracy: 0.8341 - val_back_model_accuracy: 0.9298 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 51/128
+261/261 - 16s - loss: 3.2630 - student_loss: 1.1713 - distillation_loss: 3.7859 - front_model_accuracy: 0.8385 - back_model_accuracy: 0.9385 - val_student_loss: 1.1023 - val_front_model_accuracy: 0.8307 - val_back_model_accuracy: 0.9278 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 52/128
+261/261 - 17s - loss: 4.8010 - student_loss: 2.4608 - distillation_loss: 5.3861 - front_model_accuracy: 0.8378 - back_model_accuracy: 0.9383 - val_student_loss: 1.1360 - val_front_model_accuracy: 0.8288 - val_back_model_accuracy: 0.9291 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 53/128
+261/261 - 17s - loss: 3.5084 - student_loss: 1.1227 - distillation_loss: 4.1048 - front_model_accuracy: 0.8380 - back_model_accuracy: 0.9377 - val_student_loss: 1.0677 - val_front_model_accuracy: 0.8290 - val_back_model_accuracy: 0.9283 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 54/128
+261/261 - 17s - loss: 5.8685 - student_loss: 2.5030 - distillation_loss: 6.7099 - front_model_accuracy: 0.8405 - back_model_accuracy: 0.9374 - val_student_loss: 1.1046 - val_front_model_accuracy: 0.8318 - val_back_model_accuracy: 0.9304 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 55/128
+261/261 - 16s - loss: 2.9165 - student_loss: 0.9560 - distillation_loss: 3.4067 - front_model_accuracy: 0.8396 - back_model_accuracy: 0.9381 - val_student_loss: 1.1389 - val_front_model_accuracy: 0.8314 - val_back_model_accuracy: 0.9287 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 56/128
+261/261 - 17s - loss: 4.7180 - student_loss: 2.8174 - distillation_loss: 5.1932 - front_model_accuracy: 0.8405 - back_model_accuracy: 0.9379 - val_student_loss: 1.1314 - val_front_model_accuracy: 0.8351 - val_back_model_accuracy: 0.9285 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 57/128
+261/261 - 17s - loss: 5.1797 - student_loss: 1.5933 - distillation_loss: 6.0764 - front_model_accuracy: 0.8390 - back_model_accuracy: 0.9389 - val_student_loss: 1.1609 - val_front_model_accuracy: 0.8377 - val_back_model_accuracy: 0.9269 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 58/128
+261/261 - 16s - loss: 3.0066 - student_loss: 1.2775 - distillation_loss: 3.4388 - front_model_accuracy: 0.8406 - back_model_accuracy: 0.9392 - val_student_loss: 1.0670 - val_front_model_accuracy: 0.8312 - val_back_model_accuracy: 0.9294 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 59/128
+261/261 - 17s - loss: 2.6967 - student_loss: 1.0244 - distillation_loss: 3.1148 - front_model_accuracy: 0.8408 - back_model_accuracy: 0.9392 - val_student_loss: 1.2030 - val_front_model_accuracy: 0.8314 - val_back_model_accuracy: 0.9290 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 60/128
+261/261 - 17s - loss: 1.8954 - student_loss: 0.7627 - distillation_loss: 2.1785 - front_model_accuracy: 0.8405 - back_model_accuracy: 0.9389 - val_student_loss: 1.1357 - val_front_model_accuracy: 0.8293 - val_back_model_accuracy: 0.9297 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 61/128
+261/261 - 17s - loss: 1.6719 - student_loss: 0.8659 - distillation_loss: 1.8735 - front_model_accuracy: 0.8410 - back_model_accuracy: 0.9387 - val_student_loss: 1.1612 - val_front_model_accuracy: 0.8332 - val_back_model_accuracy: 0.9286 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 62/128
+261/261 - 17s - loss: 2.5926 - student_loss: 0.8920 - distillation_loss: 3.0178 - front_model_accuracy: 0.8413 - back_model_accuracy: 0.9389 - val_student_loss: 1.2038 - val_front_model_accuracy: 0.8345 - val_back_model_accuracy: 0.9302 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 63/128
+261/261 - 17s - loss: 4.4892 - student_loss: 1.7677 - distillation_loss: 5.1696 - front_model_accuracy: 0.8416 - back_model_accuracy: 0.9393 - val_student_loss: 1.1746 - val_front_model_accuracy: 0.8363 - val_back_model_accuracy: 0.9294 - lr: 0.0010 - 17s/epoch - 63ms/step
+Epoch 64/128
+261/261 - 16s - loss: 3.0084 - student_loss: 0.9589 - distillation_loss: 3.5207 - front_model_accuracy: 0.8406 - back_model_accuracy: 0.9392 - val_student_loss: 1.1680 - val_front_model_accuracy: 0.8292 - val_back_model_accuracy: 0.9305 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 65/128
+261/261 - 17s - loss: 3.9653 - student_loss: 1.0194 - distillation_loss: 4.7018 - front_model_accuracy: 0.8416 - back_model_accuracy: 0.9392 - val_student_loss: 1.1689 - val_front_model_accuracy: 0.8352 - val_back_model_accuracy: 0.9320 - lr: 0.0010 - 17s/epoch - 64ms/step
+Epoch 66/128
+261/261 - 16s - loss: 1.9670 - student_loss: 0.7640 - distillation_loss: 2.2677 - front_model_accuracy: 0.8414 - back_model_accuracy: 0.9399 - val_student_loss: 1.1313 - val_front_model_accuracy: 0.8311 - val_back_model_accuracy: 0.9277 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 67/128
+261/261 - 16s - loss: 4.3121 - student_loss: 1.7676 - distillation_loss: 4.9483 - front_model_accuracy: 0.8424 - back_model_accuracy: 0.9394 - val_student_loss: 1.2565 - val_front_model_accuracy: 0.8282 - val_back_model_accuracy: 0.9280 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 68/128
+261/261 - 16s - loss: 3.0838 - student_loss: 1.3690 - distillation_loss: 3.5125 - front_model_accuracy: 0.8412 - back_model_accuracy: 0.9396 - val_student_loss: 1.2075 - val_front_model_accuracy: 0.8260 - val_back_model_accuracy: 0.9304 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 69/128
+261/261 - 17s - loss: 2.4268 - student_loss: 1.0683 - distillation_loss: 2.7665 - front_model_accuracy: 0.8439 - back_model_accuracy: 0.9412 - val_student_loss: 1.2089 - val_front_model_accuracy: 0.8359 - val_back_model_accuracy: 0.9304 - lr: 1.0000e-04 - 17s/epoch - 64ms/step
+Epoch 70/128
+261/261 - 16s - loss: 3.2790 - student_loss: 1.4970 - distillation_loss: 3.7245 - front_model_accuracy: 0.8443 - back_model_accuracy: 0.9416 - val_student_loss: 1.2031 - val_front_model_accuracy: 0.8351 - val_back_model_accuracy: 0.9307 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 71/128
+261/261 - 16s - loss: 3.0624 - student_loss: 0.8374 - distillation_loss: 3.6186 - front_model_accuracy: 0.8437 - back_model_accuracy: 0.9413 - val_student_loss: 1.1761 - val_front_model_accuracy: 0.8380 - val_back_model_accuracy: 0.9311 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 72/128
+261/261 - 16s - loss: 2.4555 - student_loss: 1.2543 - distillation_loss: 2.7558 - front_model_accuracy: 0.8446 - back_model_accuracy: 0.9418 - val_student_loss: 1.1531 - val_front_model_accuracy: 0.8363 - val_back_model_accuracy: 0.9298 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 73/128
+261/261 - 17s - loss: 4.1244 - student_loss: 2.4698 - distillation_loss: 4.5381 - front_model_accuracy: 0.8447 - back_model_accuracy: 0.9405 - val_student_loss: 1.1741 - val_front_model_accuracy: 0.8364 - val_back_model_accuracy: 0.9315 - lr: 1.0000e-04 - 17s/epoch - 63ms/step
+Epoch 74/128
+261/261 - 16s - loss: 3.0746 - student_loss: 1.3303 - distillation_loss: 3.5107 - front_model_accuracy: 0.8442 - back_model_accuracy: 0.9413 - val_student_loss: 1.1940 - val_front_model_accuracy: 0.8357 - val_back_model_accuracy: 0.9305 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 75/128
+261/261 - 17s - loss: 3.3189 - student_loss: 1.4504 - distillation_loss: 3.7861 - front_model_accuracy: 0.8439 - back_model_accuracy: 0.9416 - val_student_loss: 1.1594 - val_front_model_accuracy: 0.8370 - val_back_model_accuracy: 0.9308 - lr: 1.0000e-04 - 17s/epoch - 64ms/step
+Epoch 76/128
+261/261 - 16s - loss: 2.2680 - student_loss: 1.4027 - distillation_loss: 2.4844 - front_model_accuracy: 0.8442 - back_model_accuracy: 0.9420 - val_student_loss: 1.1621 - val_front_model_accuracy: 0.8346 - val_back_model_accuracy: 0.9303 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 77/128
+261/261 - 17s - loss: 3.0254 - student_loss: 1.9112 - distillation_loss: 3.3039 - front_model_accuracy: 0.8442 - back_model_accuracy: 0.9417 - val_student_loss: 1.1913 - val_front_model_accuracy: 0.8369 - val_back_model_accuracy: 0.9296 - lr: 1.0000e-04 - 17s/epoch - 64ms/step
+Epoch 78/128
+261/261 - 17s - loss: 2.6952 - student_loss: 1.2001 - distillation_loss: 3.0690 - front_model_accuracy: 0.8440 - back_model_accuracy: 0.9415 - val_student_loss: 1.2239 - val_front_model_accuracy: 0.8364 - val_back_model_accuracy: 0.9301 - lr: 1.0000e-04 - 17s/epoch - 63ms/step
+Epoch 79/128
+261/261 - 16s - loss: 5.8639 - student_loss: 2.7657 - distillation_loss: 6.6384 - front_model_accuracy: 0.8445 - back_model_accuracy: 0.9424 - val_student_loss: 1.2316 - val_front_model_accuracy: 0.8375 - val_back_model_accuracy: 0.9304 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 80/128
+261/261 - 16s - loss: 2.9902 - student_loss: 1.1819 - distillation_loss: 3.4423 - front_model_accuracy: 0.8443 - back_model_accuracy: 0.9425 - val_student_loss: 1.2170 - val_front_model_accuracy: 0.8364 - val_back_model_accuracy: 0.9295 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 81/128
+261/261 - 16s - loss: 2.7521 - student_loss: 0.7939 - distillation_loss: 3.2417 - front_model_accuracy: 0.8441 - back_model_accuracy: 0.9416 - val_student_loss: 1.2555 - val_front_model_accuracy: 0.8348 - val_back_model_accuracy: 0.9306 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 82/128
+261/261 - 16s - loss: 3.3963 - student_loss: 1.3329 - distillation_loss: 3.9121 - front_model_accuracy: 0.8441 - back_model_accuracy: 0.9418 - val_student_loss: 1.2128 - val_front_model_accuracy: 0.8363 - val_back_model_accuracy: 0.9311 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 83/128
+261/261 - 17s - loss: 4.2607 - student_loss: 1.3754 - distillation_loss: 4.9821 - front_model_accuracy: 0.8450 - back_model_accuracy: 0.9417 - val_student_loss: 1.1798 - val_front_model_accuracy: 0.8345 - val_back_model_accuracy: 0.9303 - lr: 1.0000e-04 - 17s/epoch - 63ms/step
+Epoch 84/128
+261/261 - 16s - loss: 3.3133 - student_loss: 0.8518 - distillation_loss: 3.9287 - front_model_accuracy: 0.8447 - back_model_accuracy: 0.9415 - val_student_loss: 1.1585 - val_front_model_accuracy: 0.8354 - val_back_model_accuracy: 0.9303 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 85/128
+261/261 - 16s - loss: 3.5563 - student_loss: 1.4216 - distillation_loss: 4.0899 - front_model_accuracy: 0.8444 - back_model_accuracy: 0.9419 - val_student_loss: 1.2408 - val_front_model_accuracy: 0.8361 - val_back_model_accuracy: 0.9306 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 86/128
+261/261 - 16s - loss: 2.5976 - student_loss: 0.5849 - distillation_loss: 3.1008 - front_model_accuracy: 0.8450 - back_model_accuracy: 0.9416 - val_student_loss: 1.2020 - val_front_model_accuracy: 0.8346 - val_back_model_accuracy: 0.9301 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 87/128
+261/261 - 17s - loss: 3.1401 - student_loss: 1.3687 - distillation_loss: 3.5830 - front_model_accuracy: 0.8446 - back_model_accuracy: 0.9425 - val_student_loss: 1.2563 - val_front_model_accuracy: 0.8347 - val_back_model_accuracy: 0.9302 - lr: 1.0000e-04 - 17s/epoch - 63ms/step
+Epoch 88/128
+261/261 - 16s - loss: 4.6874 - student_loss: 1.6968 - distillation_loss: 5.4351 - front_model_accuracy: 0.8440 - back_model_accuracy: 0.9427 - val_student_loss: 1.1866 - val_front_model_accuracy: 0.8370 - val_back_model_accuracy: 0.9305 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 89/128
+261/261 - 16s - loss: 3.7177 - student_loss: 0.9977 - distillation_loss: 4.3977 - front_model_accuracy: 0.8452 - back_model_accuracy: 0.9425 - val_student_loss: 1.2591 - val_front_model_accuracy: 0.8359 - val_back_model_accuracy: 0.9299 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 90/128
+261/261 - 16s - loss: 3.1342 - student_loss: 0.9806 - distillation_loss: 3.6726 - front_model_accuracy: 0.8437 - back_model_accuracy: 0.9424 - val_student_loss: 1.2214 - val_front_model_accuracy: 0.8327 - val_back_model_accuracy: 0.9300 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 91/128
+261/261 - 16s - loss: 4.1632 - student_loss: 2.3032 - distillation_loss: 4.6282 - front_model_accuracy: 0.8435 - back_model_accuracy: 0.9421 - val_student_loss: 1.1665 - val_front_model_accuracy: 0.8364 - val_back_model_accuracy: 0.9300 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 92/128
+261/261 - 16s - loss: 2.8410 - student_loss: 1.9992 - distillation_loss: 3.0514 - front_model_accuracy: 0.8447 - back_model_accuracy: 0.9420 - val_student_loss: 1.2418 - val_front_model_accuracy: 0.8395 - val_back_model_accuracy: 0.9306 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 93/128
+261/261 - 17s - loss: 2.1992 - student_loss: 0.8878 - distillation_loss: 2.5270 - front_model_accuracy: 0.8447 - back_model_accuracy: 0.9422 - val_student_loss: 1.2239 - val_front_model_accuracy: 0.8355 - val_back_model_accuracy: 0.9298 - lr: 1.0000e-04 - 17s/epoch - 64ms/step
+Epoch 94/128
+261/261 - 17s - loss: 2.0070 - student_loss: 0.7802 - distillation_loss: 2.3138 - front_model_accuracy: 0.8443 - back_model_accuracy: 0.9418 - val_student_loss: 1.1595 - val_front_model_accuracy: 0.8345 - val_back_model_accuracy: 0.9299 - lr: 1.0000e-04 - 17s/epoch - 64ms/step
+Epoch 95/128
+261/261 - 16s - loss: 2.2395 - student_loss: 1.7642 - distillation_loss: 2.3584 - front_model_accuracy: 0.8445 - back_model_accuracy: 0.9427 - val_student_loss: 1.2258 - val_front_model_accuracy: 0.8359 - val_back_model_accuracy: 0.9304 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 96/128
+261/261 - 16s - loss: 2.1940 - student_loss: 0.5186 - distillation_loss: 2.6128 - front_model_accuracy: 0.8442 - back_model_accuracy: 0.9432 - val_student_loss: 1.2317 - val_front_model_accuracy: 0.8391 - val_back_model_accuracy: 0.9300 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 97/128
+261/261 - 16s - loss: 3.4524 - student_loss: 1.7152 - distillation_loss: 3.8867 - front_model_accuracy: 0.8439 - back_model_accuracy: 0.9417 - val_student_loss: 1.1948 - val_front_model_accuracy: 0.8359 - val_back_model_accuracy: 0.9291 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 98/128
+261/261 - 17s - loss: 3.2846 - student_loss: 1.1311 - distillation_loss: 3.8229 - front_model_accuracy: 0.8439 - back_model_accuracy: 0.9420 - val_student_loss: 1.1605 - val_front_model_accuracy: 0.8386 - val_back_model_accuracy: 0.9300 - lr: 1.0000e-04 - 17s/epoch - 64ms/step
+Epoch 99/128
+261/261 - 16s - loss: 1.2941 - student_loss: 0.4333 - distillation_loss: 1.5093 - front_model_accuracy: 0.8441 - back_model_accuracy: 0.9421 - val_student_loss: 1.2352 - val_front_model_accuracy: 0.8367 - val_back_model_accuracy: 0.9288 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 100/128
+261/261 - 16s - loss: 1.8837 - student_loss: 1.3108 - distillation_loss: 2.0269 - front_model_accuracy: 0.8447 - back_model_accuracy: 0.9421 - val_student_loss: 1.1698 - val_front_model_accuracy: 0.8353 - val_back_model_accuracy: 0.9284 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 101/128
+261/261 - 17s - loss: 1.9451 - student_loss: 0.8331 - distillation_loss: 2.2231 - front_model_accuracy: 0.8441 - back_model_accuracy: 0.9423 - val_student_loss: 1.2378 - val_front_model_accuracy: 0.8355 - val_back_model_accuracy: 0.9294 - lr: 1.0000e-04 - 17s/epoch - 64ms/step
+Epoch 102/128
+261/261 - 16s - loss: 2.6100 - student_loss: 1.6649 - distillation_loss: 2.8463 - front_model_accuracy: 0.8439 - back_model_accuracy: 0.9428 - val_student_loss: 1.2288 - val_front_model_accuracy: 0.8345 - val_back_model_accuracy: 0.9298 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 103/128
+261/261 - 16s - loss: 3.8402 - student_loss: 2.0949 - distillation_loss: 4.2765 - front_model_accuracy: 0.8447 - back_model_accuracy: 0.9424 - val_student_loss: 1.2572 - val_front_model_accuracy: 0.8360 - val_back_model_accuracy: 0.9298 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 104/128
+261/261 - 16s - loss: 1.8060 - student_loss: 0.7499 - distillation_loss: 2.0700 - front_model_accuracy: 0.8444 - back_model_accuracy: 0.9425 - val_student_loss: 1.2229 - val_front_model_accuracy: 0.8390 - val_back_model_accuracy: 0.9303 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 105/128
+261/261 - 16s - loss: 1.7477 - student_loss: 0.9526 - distillation_loss: 1.9465 - front_model_accuracy: 0.8445 - back_model_accuracy: 0.9423 - val_student_loss: 1.1898 - val_front_model_accuracy: 0.8359 - val_back_model_accuracy: 0.9292 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 106/128
+261/261 - 16s - loss: 2.7868 - student_loss: 0.4749 - distillation_loss: 3.3647 - front_model_accuracy: 0.8443 - back_model_accuracy: 0.9421 - val_student_loss: 1.2035 - val_front_model_accuracy: 0.8337 - val_back_model_accuracy: 0.9288 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 107/128
+261/261 - 16s - loss: 1.9553 - student_loss: 0.8311 - distillation_loss: 2.2364 - front_model_accuracy: 0.8441 - back_model_accuracy: 0.9412 - val_student_loss: 1.2047 - val_front_model_accuracy: 0.8369 - val_back_model_accuracy: 0.9292 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 108/128
+261/261 - 16s - loss: 2.6455 - student_loss: 1.3065 - distillation_loss: 2.9802 - front_model_accuracy: 0.8442 - back_model_accuracy: 0.9417 - val_student_loss: 1.2022 - val_front_model_accuracy: 0.8367 - val_back_model_accuracy: 0.9288 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 109/128
+261/261 - 17s - loss: 4.6481 - student_loss: 1.9611 - distillation_loss: 5.3199 - front_model_accuracy: 0.8455 - back_model_accuracy: 0.9420 - val_student_loss: 1.2731 - val_front_model_accuracy: 0.8365 - val_back_model_accuracy: 0.9296 - lr: 1.0000e-04 - 17s/epoch - 64ms/step
+Epoch 110/128
+261/261 - 16s - loss: 2.9606 - student_loss: 1.0755 - distillation_loss: 3.4319 - front_model_accuracy: 0.8445 - back_model_accuracy: 0.9425 - val_student_loss: 1.1700 - val_front_model_accuracy: 0.8348 - val_back_model_accuracy: 0.9294 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 111/128
+261/261 - 16s - loss: 2.6303 - student_loss: 0.7505 - distillation_loss: 3.1003 - front_model_accuracy: 0.8449 - back_model_accuracy: 0.9421 - val_student_loss: 1.2128 - val_front_model_accuracy: 0.8342 - val_back_model_accuracy: 0.9307 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 112/128
+261/261 - 16s - loss: 3.0293 - student_loss: 1.0147 - distillation_loss: 3.5330 - front_model_accuracy: 0.8446 - back_model_accuracy: 0.9424 - val_student_loss: 1.1957 - val_front_model_accuracy: 0.8323 - val_back_model_accuracy: 0.9290 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 113/128
+261/261 - 16s - loss: 3.1353 - student_loss: 1.7822 - distillation_loss: 3.4736 - front_model_accuracy: 0.8445 - back_model_accuracy: 0.9419 - val_student_loss: 1.1583 - val_front_model_accuracy: 0.8336 - val_back_model_accuracy: 0.9305 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 114/128
+261/261 - 17s - loss: 2.6844 - student_loss: 1.4990 - distillation_loss: 2.9807 - front_model_accuracy: 0.8451 - back_model_accuracy: 0.9423 - val_student_loss: 1.1804 - val_front_model_accuracy: 0.8342 - val_back_model_accuracy: 0.9299 - lr: 1.0000e-04 - 17s/epoch - 63ms/step
+Epoch 115/128
+261/261 - 16s - loss: 3.0405 - student_loss: 0.9732 - distillation_loss: 3.5574 - front_model_accuracy: 0.8445 - back_model_accuracy: 0.9431 - val_student_loss: 1.1762 - val_front_model_accuracy: 0.8368 - val_back_model_accuracy: 0.9291 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 116/128
+261/261 - 16s - loss: 3.9654 - student_loss: 2.0459 - distillation_loss: 4.4453 - front_model_accuracy: 0.8449 - back_model_accuracy: 0.9422 - val_student_loss: 1.1821 - val_front_model_accuracy: 0.8373 - val_back_model_accuracy: 0.9293 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 117/128
+261/261 - 17s - loss: 2.0180 - student_loss: 1.0905 - distillation_loss: 2.2499 - front_model_accuracy: 0.8449 - back_model_accuracy: 0.9424 - val_student_loss: 1.1811 - val_front_model_accuracy: 0.8364 - val_back_model_accuracy: 0.9294 - lr: 1.0000e-04 - 17s/epoch - 64ms/step
+Epoch 118/128
+261/261 - 16s - loss: 3.7909 - student_loss: 1.7481 - distillation_loss: 4.3016 - front_model_accuracy: 0.8443 - back_model_accuracy: 0.9427 - val_student_loss: 1.1900 - val_front_model_accuracy: 0.8349 - val_back_model_accuracy: 0.9296 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 119/128
+261/261 - 16s - loss: 3.1256 - student_loss: 0.8263 - distillation_loss: 3.7004 - front_model_accuracy: 0.8445 - back_model_accuracy: 0.9417 - val_student_loss: 1.2107 - val_front_model_accuracy: 0.8344 - val_back_model_accuracy: 0.9286 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 120/128
+261/261 - 16s - loss: 2.6803 - student_loss: 0.9520 - distillation_loss: 3.1124 - front_model_accuracy: 0.8453 - back_model_accuracy: 0.9414 - val_student_loss: 1.1932 - val_front_model_accuracy: 0.8351 - val_back_model_accuracy: 0.9296 - lr: 1.0000e-04 - 16s/epoch - 63ms/step
+Epoch 121/128
+261/261 - 16s - loss: 1.7843 - student_loss: 0.3066 - distillation_loss: 2.1537 - front_model_accuracy: 0.8448 - back_model_accuracy: 0.9425 - val_student_loss: 1.2048 - val_front_model_accuracy: 0.8382 - val_back_model_accuracy: 0.9305 - lr: 1.0000e-04 - 16s/epoch - 62ms/step
+Epoch 122/128
+261/261 - 17s - loss: 2.0073 - student_loss: 0.7415 - distillation_loss: 2.3237 - front_model_accuracy: 0.8446 - back_model_accuracy: 0.9422 - val_student_loss: 1.2203 - val_front_model_accuracy: 0.8363 - val_back_model_accuracy: 0.9302 - lr: 1.0000e-04 - 17s/epoch - 64ms/step
+ABLATION omega_6211 omega=2.0: val_front=83.95% val_back=93.06% epochs=122 time=33.3 min

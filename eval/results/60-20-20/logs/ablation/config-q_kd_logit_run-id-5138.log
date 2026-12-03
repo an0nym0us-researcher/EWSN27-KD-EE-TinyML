@@ -1,0 +1,107 @@
+ablation/train_ablation.py --config q_kd_logit --run-id 5138
+2026-11-26 02:38:35.260180: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-26 02:38:35.260232: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-26 02:38:35.261532: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+Epoch 1/128
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795660738.606465     345 device_compiler.h:186] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+261/261 - 25s - acc: 0.8435 - student_loss: 0.3494 - distillation_loss: 0.9863 - val_acc: 0.8994 - val_student_loss: 0.2440 - lr: 0.0010 - 25s/epoch - 94ms/step
+Epoch 2/128
+261/261 - 14s - acc: 0.9116 - student_loss: 0.2581 - distillation_loss: 0.7522 - val_acc: 0.9182 - val_student_loss: 0.1784 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 3/128
+261/261 - 14s - acc: 0.9192 - student_loss: 0.2287 - distillation_loss: 0.8719 - val_acc: 0.9266 - val_student_loss: 0.1747 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 4/128
+261/261 - 14s - acc: 0.9233 - student_loss: 0.0960 - distillation_loss: 0.4543 - val_acc: 0.9233 - val_student_loss: 0.1704 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 5/128
+261/261 - 14s - acc: 0.9256 - student_loss: 0.1786 - distillation_loss: 0.5482 - val_acc: 0.9260 - val_student_loss: 0.1490 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 6/128
+261/261 - 14s - acc: 0.9263 - student_loss: 0.0758 - distillation_loss: 0.0993 - val_acc: 0.9187 - val_student_loss: 0.1817 - lr: 0.0010 - 14s/epoch - 54ms/step
+Epoch 7/128
+261/261 - 14s - acc: 0.9284 - student_loss: 0.3622 - distillation_loss: 0.4304 - val_acc: 0.9293 - val_student_loss: 0.1562 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 8/128
+261/261 - 14s - acc: 0.9301 - student_loss: 0.1399 - distillation_loss: 0.3161 - val_acc: 0.9300 - val_student_loss: 0.1487 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 9/128
+261/261 - 14s - acc: 0.9337 - student_loss: 0.1080 - distillation_loss: 0.4713 - val_acc: 0.9311 - val_student_loss: 0.1346 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 10/128
+261/261 - 14s - acc: 0.9334 - student_loss: 0.1698 - distillation_loss: 0.3363 - val_acc: 0.9303 - val_student_loss: 0.1365 - lr: 0.0010 - 14s/epoch - 54ms/step
+Epoch 11/128
+261/261 - 14s - acc: 0.9344 - student_loss: 0.1036 - distillation_loss: 0.4994 - val_acc: 0.9293 - val_student_loss: 0.1448 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 12/128
+261/261 - 14s - acc: 0.9348 - student_loss: 0.1192 - distillation_loss: 0.2646 - val_acc: 0.9324 - val_student_loss: 0.1495 - lr: 0.0010 - 14s/epoch - 54ms/step
+Epoch 13/128
+261/261 - 14s - acc: 0.9360 - student_loss: 0.1713 - distillation_loss: 0.2309 - val_acc: 0.9305 - val_student_loss: 0.1333 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 14/128
+261/261 - 14s - acc: 0.9364 - student_loss: 0.1217 - distillation_loss: 0.5682 - val_acc: 0.9315 - val_student_loss: 0.1530 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 15/128
+261/261 - 14s - acc: 0.9373 - student_loss: 0.2953 - distillation_loss: 0.3478 - val_acc: 0.9311 - val_student_loss: 0.1291 - lr: 0.0010 - 14s/epoch - 54ms/step
+Epoch 16/128
+261/261 - 14s - acc: 0.9366 - student_loss: 0.3194 - distillation_loss: 0.2093 - val_acc: 0.9325 - val_student_loss: 0.1282 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 17/128
+261/261 - 14s - acc: 0.9367 - student_loss: 0.2172 - distillation_loss: 0.7074 - val_acc: 0.9321 - val_student_loss: 0.1250 - lr: 0.0010 - 14s/epoch - 54ms/step
+Epoch 18/128
+261/261 - 14s - acc: 0.9377 - student_loss: 0.1161 - distillation_loss: 0.3468 - val_acc: 0.9313 - val_student_loss: 0.1325 - lr: 0.0010 - 14s/epoch - 54ms/step
+Epoch 19/128
+261/261 - 14s - acc: 0.9377 - student_loss: 0.1893 - distillation_loss: 0.2094 - val_acc: 0.9324 - val_student_loss: 0.1290 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 20/128
+261/261 - 14s - acc: 0.9374 - student_loss: 0.3261 - distillation_loss: 0.3302 - val_acc: 0.9335 - val_student_loss: 0.1247 - lr: 0.0010 - 14s/epoch - 54ms/step
+Epoch 21/128
+261/261 - 14s - acc: 0.9385 - student_loss: 0.1283 - distillation_loss: 0.0720 - val_acc: 0.9320 - val_student_loss: 0.1227 - lr: 0.0010 - 14s/epoch - 53ms/step
+Epoch 22/128
+261/261 - 14s - acc: 0.9388 - student_loss: 0.4607 - distillation_loss: 0.4993 - val_acc: 0.9322 - val_student_loss: 0.1254 - lr: 0.0010 - 14s/epoch - 54ms/step
+Epoch 23/128
+261/261 - 16s - acc: 0.9386 - student_loss: 0.0192 - distillation_loss: 0.3525 - val_acc: 0.9317 - val_student_loss: 0.1322 - lr: 0.0010 - 16s/epoch - 60ms/step
+Epoch 24/128
+261/261 - 16s - acc: 0.9393 - student_loss: 0.0841 - distillation_loss: 0.0820 - val_acc: 0.9307 - val_student_loss: 0.1547 - lr: 0.0010 - 16s/epoch - 63ms/step
+Epoch 25/128
+261/261 - 17s - acc: 0.9390 - student_loss: 0.0487 - distillation_loss: 0.2926 - val_acc: 0.9316 - val_student_loss: 0.1364 - lr: 0.0010 - 17s/epoch - 66ms/step
+Epoch 26/128
+261/261 - 17s - acc: 0.9392 - student_loss: 0.2338 - distillation_loss: 0.5195 - val_acc: 0.9326 - val_student_loss: 0.1359 - lr: 0.0010 - 17s/epoch - 66ms/step
+Epoch 27/128
+261/261 - 17s - acc: 0.9398 - student_loss: 0.0921 - distillation_loss: 0.2821 - val_acc: 0.9315 - val_student_loss: 0.1288 - lr: 0.0010 - 17s/epoch - 65ms/step
+Epoch 28/128
+261/261 - 17s - acc: 0.9401 - student_loss: 0.0233 - distillation_loss: 0.1897 - val_acc: 0.9319 - val_student_loss: 0.1536 - lr: 0.0010 - 17s/epoch - 66ms/step
+Epoch 29/128
+261/261 - 17s - acc: 0.9402 - student_loss: 0.1192 - distillation_loss: 0.1898 - val_acc: 0.9311 - val_student_loss: 0.1438 - lr: 0.0010 - 17s/epoch - 66ms/step
+Epoch 30/128
+261/261 - 17s - acc: 0.9404 - student_loss: 0.1335 - distillation_loss: 0.2455 - val_acc: 0.9314 - val_student_loss: 0.1394 - lr: 0.0010 - 17s/epoch - 66ms/step
+Epoch 31/128
+261/261 - 17s - acc: 0.9407 - student_loss: 0.2022 - distillation_loss: 0.4054 - val_acc: 0.9318 - val_student_loss: 0.1442 - lr: 0.0010 - 17s/epoch - 66ms/step
+Epoch 32/128
+261/261 - 17s - acc: 0.9432 - student_loss: 0.4735 - distillation_loss: 0.2957 - val_acc: 0.9335 - val_student_loss: 0.1288 - lr: 1.0000e-04 - 17s/epoch - 65ms/step
+Epoch 33/128
+261/261 - 17s - acc: 0.9432 - student_loss: 0.0586 - distillation_loss: 0.1598 - val_acc: 0.9328 - val_student_loss: 0.1406 - lr: 1.0000e-04 - 17s/epoch - 66ms/step
+Epoch 34/128
+261/261 - 15s - acc: 0.9432 - student_loss: 0.4597 - distillation_loss: 0.3109 - val_acc: 0.9323 - val_student_loss: 0.1328 - lr: 1.0000e-04 - 15s/epoch - 58ms/step
+Epoch 35/128
+261/261 - 14s - acc: 0.9428 - student_loss: 0.1322 - distillation_loss: 0.1539 - val_acc: 0.9322 - val_student_loss: 0.1457 - lr: 1.0000e-04 - 14s/epoch - 52ms/step
+Epoch 36/128
+261/261 - 14s - acc: 0.9433 - student_loss: 0.0930 - distillation_loss: 0.1740 - val_acc: 0.9321 - val_student_loss: 0.1443 - lr: 1.0000e-04 - 14s/epoch - 52ms/step
+Epoch 37/128
+261/261 - 14s - acc: 0.9424 - student_loss: 0.1655 - distillation_loss: 0.0732 - val_acc: 0.9332 - val_student_loss: 0.1384 - lr: 1.0000e-04 - 14s/epoch - 52ms/step
+Epoch 38/128
+261/261 - 14s - acc: 0.9424 - student_loss: 0.1645 - distillation_loss: 0.3104 - val_acc: 0.9321 - val_student_loss: 0.1314 - lr: 1.0000e-04 - 14s/epoch - 52ms/step
+Epoch 39/128
+261/261 - 15s - acc: 0.9424 - student_loss: 0.1628 - distillation_loss: 0.2857 - val_acc: 0.9324 - val_student_loss: 0.1489 - lr: 1.0000e-04 - 15s/epoch - 56ms/step
+Epoch 40/128
+261/261 - 17s - acc: 0.9428 - student_loss: 0.3354 - distillation_loss: 0.3062 - val_acc: 0.9328 - val_student_loss: 0.1379 - lr: 1.0000e-04 - 17s/epoch - 63ms/step
+Epoch 41/128
+261/261 - 17s - acc: 0.9438 - student_loss: 0.3957 - distillation_loss: 0.3755 - val_acc: 0.9329 - val_student_loss: 0.1315 - lr: 1.0000e-04 - 17s/epoch - 65ms/step
+Epoch 42/128
+261/261 - 17s - acc: 0.9430 - student_loss: 0.4321 - distillation_loss: 0.4061 - val_acc: 0.9325 - val_student_loss: 0.1489 - lr: 1.0000e-04 - 17s/epoch - 65ms/step
+Epoch 43/128
+261/261 - 17s - acc: 0.9435 - student_loss: 0.4689 - distillation_loss: 0.3731 - val_acc: 0.9326 - val_student_loss: 0.1481 - lr: 1.0000e-04 - 17s/epoch - 66ms/step
+Epoch 44/128
+261/261 - 17s - acc: 0.9434 - student_loss: 0.3329 - distillation_loss: 0.1934 - val_acc: 0.9333 - val_student_loss: 0.1473 - lr: 1.0000e-04 - 17s/epoch - 66ms/step
+Epoch 45/128
+261/261 - 17s - acc: 0.9431 - student_loss: 0.5305 - distillation_loss: 0.3181 - val_acc: 0.9333 - val_student_loss: 0.1401 - lr: 1.0000e-04 - 17s/epoch - 65ms/step
+Epoch 46/128
+261/261 - 17s - acc: 0.9431 - student_loss: 0.2299 - distillation_loss: 0.5312 - val_acc: 0.9326 - val_student_loss: 0.1409 - lr: 1.0000e-04 - 17s/epoch - 65ms/step
+Epoch 47/128
+261/261 - 14s - acc: 0.9441 - student_loss: 0.0076 - distillation_loss: 0.0493 - val_acc: 0.9328 - val_student_loss: 0.1357 - lr: 1.0000e-04 - 14s/epoch - 53ms/step
+Epoch 48/128
+261/261 - 14s - acc: 0.9437 - student_loss: 0.4037 - distillation_loss: 0.1965 - val_acc: 0.9321 - val_student_loss: 0.1378 - lr: 1.0000e-04 - 14s/epoch - 52ms/step
+Epoch 49/128
+261/261 - 13s - acc: 0.9432 - student_loss: 0.0508 - distillation_loss: 0.1805 - val_acc: 0.9314 - val_student_loss: 0.1446 - lr: 1.0000e-04 - 13s/epoch - 51ms/step
+Epoch 50/128
+261/261 - 14s - acc: 0.9431 - student_loss: 0.0073 - distillation_loss: 0.0739 - val_acc: 0.9322 - val_student_loss: 0.1350 - lr: 1.0000e-04 - 14s/epoch - 53ms/step
+ABLATION q_kd_logit_5138 omega=None: val_front=n/a val_back=93.35% epochs=50 time=12.8 min
